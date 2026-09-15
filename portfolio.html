@@ -12,9 +12,13 @@
         content="Découvrez les résultats avant/après de HYDA SERVICES : nettoyage de canapés, matelas et intérieurs automobiles à Garges-lès-Gonesse, Sarcelles, Gonesse et dans tout le Val-d'Oise.">
 
     <meta name="keywords"
-        content="avant après nettoyage canapé, nettoyage matelas Garges-lès-Gonesse, nettoyage voiture Val-d'Oise, nettoyage canapé Sarcelles, nettoyage textile à domicile">
+        content="avant après nettoyage canapé, avant après nettoyage voiture, nettoyage matelas Garges-lès-Gonesse, nettoyage canapé Sarcelles, nettoyage automobile Val-d'Oise, nettoyage textile à domicile">
 
     <link rel="canonical" href="https://www.hydaservices.fr/portfolio.html">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="geo.region" content="FR-95">
+    <meta name="geo.placename" content="Garges-lès-Gonesse">
 
 
     <!-- Bootstrap -->
@@ -36,17 +40,139 @@
     <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="/assets/icons/site.webmanifest">
 
+
+    <!-- Données structurées -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "name": "Réalisations avant/après de HYDA SERVICES",
+      "description": "Résultats avant/après de nettoyage professionnel de véhicules, canapés et matelas à domicile dans le Val-d'Oise.",
+      "url": "https://www.hydaservices.fr/portfolio.html",
+      "image": [
+        "https://www.hydaservices.fr/images/avant-auto.jpg",
+        "https://www.hydaservices.fr/images/apres-auto.jpg",
+        "https://www.hydaservices.fr/images/avant-canape.webp",
+        "https://www.hydaservices.fr/images/apres-canape.webp",
+        "https://www.hydaservices.fr/images/avant-matelas.webp",
+        "https://www.hydaservices.fr/images/apres-matelas.webp"
+      ]
+    }
+    </script>
+
+
+    <!-- Effets 3D premium -->
+    <style>
+        .portfolio-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform .18s ease-out,
+                box-shadow .35s ease,
+                border-color .35s ease;
+        }
+
+        .portfolio-card > * {
+            transform: translateZ(16px);
+        }
+
+        .before-after-container {
+            transform-style: preserve-3d;
+            overflow: hidden;
+        }
+
+        .before-after-container img {
+            transition: transform .5s cubic-bezier(.2,.7,.2,1),
+                        filter .5s ease;
+        }
+
+        .portfolio-card:hover .base-image,
+        .portfolio-card:hover .overlay-image {
+            transform: scale(1.025);
+        }
+
+        .portfolio-card:hover {
+            box-shadow:
+                0 30px 65px rgba(15,23,42,.18),
+                0 0 40px rgba(10,132,255,.08);
+        }
+
+        .portfolio-card::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            top: -110px;
+            left: -110px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                rgba(255,255,255,.30) 0%,
+                rgba(73,184,255,.10) 35%,
+                transparent 70%
+            );
+            opacity: 0;
+            pointer-events: none;
+            transform: translateZ(40px);
+            transition: opacity .35s ease;
+        }
+
+        .portfolio-card:hover::after {
+            opacity: 1;
+        }
+
+        .slider-button {
+            transform: translateX(-50%) translateZ(45px);
+            box-shadow:
+                0 8px 25px rgba(0,0,0,.24),
+                0 0 20px rgba(255,255,255,.18);
+            transition: box-shadow .25s ease, transform .25s ease;
+        }
+
+        .portfolio-card:hover .slider-button {
+            transform: translateX(-50%) translateZ(55px) scale(1.06);
+        }
+
+        .label-before,
+        .label-after {
+            transform: translateZ(30px);
+        }
+
+        @media (max-width: 991.98px) {
+            .portfolio-card,
+            .before-after-container,
+            .before-after-container img {
+                transform: none !important;
+            }
+
+            .portfolio-card > * {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .portfolio-card,
+            .before-after-container img,
+            .slider-button {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- Navbar -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navigation principale">
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold" href="/index.html">
                 HYDA SERVICES
             </a>
 
@@ -62,7 +188,7 @@
                  <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="/index.html">
+                        <a class="nav-link" href="/index.html">
                             Accueil
                         </a>
                     </li>
@@ -110,7 +236,7 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="/portfolio.html">
+                        <a class="nav-link active" href="/portfolio.html" aria-current="page">
                             Réalisations
                         </a>
                     </li>
@@ -135,13 +261,15 @@
 
     </nav>
 
+    <main>
+
     <!-- Header -->
 
     <section class="page-header">
 
         <div class="container text-center">
 
-            <h1>Nos réalisations avant / après</h1>
+            <h1>Nos réalisations de nettoyage avant / après</h1>
 
             <p class="lead mt-3">
 
@@ -161,9 +289,9 @@
 
             <div class="section-title reveal">
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="realisations-title">
 
-                    Des résultats visibles dès la première intervention
+                    Des résultats visibles après le nettoyage professionnel
 
                 </h2>
 
@@ -181,7 +309,7 @@
 
     <!-- Galerie -->
 
-    <section class="pb-5">
+    <section class="pb-5" aria-labelledby="realisations-title">
 
         <div class="container">
 
@@ -195,16 +323,16 @@
 
                         <div class="before-after-container">
 
-                            <img src="images/avant-auto.jpg" alt="Intérieur voiture avant nettoyage" class="base-image">
+                            <img src="images/avant-auto.jpg" alt="Intérieur de voiture avant nettoyage professionnel à domicile" class="base-image" loading="lazy" decoding="async">
 
                             <div class="overlay-wrapper">
 
-                                <img src="images/apres-auto.jpg" alt="Intérieur voiture après nettoyage"
-                                    class="overlay-image">
+                                <img src="images/apres-auto.jpg" alt="Intérieur de voiture après nettoyage professionnel à domicile"
+                                    class="overlay-image" loading="lazy" decoding="async">
 
                             </div>
 
-                            <input type="range" class="slider" min="0" max="100" value="50">
+                            <input type="range" class="slider" min="0" max="100" value="50" aria-label="Comparer le résultat avant et après le nettoyage">
 
                             <div class="slider-line"></div>
 
@@ -244,15 +372,16 @@
 
                         <div class="before-after-container">
 
-                            <img src="images/avant-canape.webp" alt="Canapé avant nettoyage" class="base-image">
+                            <img src="images/avant-canape.webp" alt="Canapé en tissu avant nettoyage professionnel" class="base-image" loading="lazy" decoding="async">
 
                             <div class="overlay-wrapper">
 
-                                <img src="images/apres-canape.webp" alt="Canapé après nettoyage" class="overlay-image">
+                                <img src="images/apres-canape.webp" alt="Canapé en tissu après nettoyage professionnel"
+                                    class="overlay-image" loading="lazy" decoding="async">
 
                             </div>
 
-                            <input type="range" class="slider" min="0" max="100" value="50">
+                            <input type="range" class="slider" min="0" max="100" value="50" aria-label="Comparer le résultat avant et après le nettoyage">
 
                             <div class="slider-line"></div>
 
@@ -292,16 +421,16 @@
 
                         <div class="before-after-container">
 
-                            <img src="images/avant-matelas.webp" alt="Matelas avant nettoyage" class="base-image">
+                            <img src="images/avant-matelas.webp" alt="Matelas avant nettoyage professionnel à domicile" class="base-image" loading="lazy" decoding="async">
 
                             <div class="overlay-wrapper">
 
-                                <img src="images/apres-matelas.webp" alt="Matelas après nettoyage"
-                                    class="overlay-image">
+                                <img src="images/apres-matelas.webp" alt="Matelas après nettoyage professionnel à domicile"
+                                    class="overlay-image" loading="lazy" decoding="async">
 
                             </div>
 
-                            <input type="range" class="slider" min="0" max="100" value="50">
+                            <input type="range" class="slider" min="0" max="100" value="50" aria-label="Comparer le résultat avant et après le nettoyage">
 
                             <div class="slider-line"></div>
 
@@ -381,13 +510,13 @@
 
             <div class="d-flex flex-wrap justify-content-center gap-3">
 
-                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-4">
+                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
 
                     Demander un devis
 
                 </a>
 
-                <a href="https://wa.me/33672519938" target="_blank"
+                <a href="https://wa.me/33672519938" target="_blank" rel="noopener noreferrer"
                     class="btn btn-outline-light btn-lg rounded-pill px-4">
 
                     <i class="bi bi-whatsapp me-2"></i>
@@ -401,6 +530,8 @@
         </div>
 
     </section>
+
+    </main>
 
     <!-- Footer -->
 
@@ -462,7 +593,7 @@
 
     <!-- WhatsApp -->
 
-    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank"
+    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
         aria-label="Contacter HYDA SERVICES sur WhatsApp">
 
         <i class="bi bi-whatsapp"></i>

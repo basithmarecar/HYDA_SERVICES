@@ -9,9 +9,13 @@
     <title>À propos | HYDA SERVICES - Nettoyage textile à Garges-lès-Gonesse</title>
 
     <meta name="description"
-        content="Découvrez HYDA SERVICES, spécialiste du nettoyage de canapés, matelas, tapis et sièges automobiles à Garges-lès-Gonesse, dans le Val-d'Oise et en Île-de-France.">
+        content="Découvrez HYDA SERVICES, spécialiste du nettoyage professionnel à domicile de canapés, matelas, tapis, fauteuils et intérieurs automobiles à Garges-lès-Gonesse, dans le Val-d'Oise et en Île-de-France.">
 
     <meta name="author" content="HYDA SERVICES">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="geo.region" content="FR-95">
+    <meta name="geo.placename" content="Garges-lès-Gonesse">
 
     <link rel="canonical" href="https://www.hydaservices.fr/about.html">
 
@@ -28,6 +32,14 @@
     <meta property="og:url" content="https://www.hydaservices.fr/about.html">
 
     <meta property="og:image" content="https://www.hydaservices.fr/images/hero-cleaning.webp">
+    <meta property="og:image:alt" content="HYDA SERVICES - Nettoyage professionnel à domicile">
+    <meta property="og:site_name" content="HYDA SERVICES">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="À propos de HYDA SERVICES - Nettoyage professionnel à domicile">
+    <meta name="twitter:description" content="Découvrez HYDA SERVICES, spécialiste du nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.">
+    <meta name="twitter:image" content="https://www.hydaservices.fr/images/hero-cleaning.webp">
 
 
     <!-- Bootstrap 5 -->
@@ -59,6 +71,14 @@
       "url": "https://www.hydaservices.fr/",
       "telephone": "+33672519938",
       "email": "hydaservices@gmail.com",
+      "priceRange": "€€",
+      "serviceType": [
+        "Nettoyage de canapés",
+        "Nettoyage de matelas",
+        "Nettoyage de tapis",
+        "Nettoyage de fauteuils",
+        "Nettoyage intérieur automobile"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "9 rue François Mansart",
@@ -74,17 +94,129 @@
     }
     </script>
 
+
+    <!-- Effets 3D premium -->
+    <style>
+        .about-main-image {
+            transform-style: preserve-3d;
+            will-change: transform;
+            transition:
+                transform .45s cubic-bezier(.2,.7,.2,1),
+                box-shadow .45s ease,
+                filter .45s ease;
+        }
+
+        .about-main-image:hover {
+            transform: perspective(1100px) rotateY(-3deg) rotateX(2deg) translateY(-6px) scale(1.01);
+            box-shadow: 0 28px 60px rgba(15, 23, 42, .22) !important;
+            filter: saturate(1.04);
+        }
+
+        .glass-card,
+        .stat-card,
+        .service-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            position: relative;
+            transition:
+                transform .22s ease-out,
+                box-shadow .35s ease,
+                border-color .35s ease;
+        }
+
+        .glass-card > *,
+        .stat-card > *,
+        .service-card > * {
+            transform: translateZ(16px);
+        }
+
+        .glass-card:hover,
+        .stat-card:hover,
+        .service-card:hover {
+            transform: perspective(900px) translateY(-7px) rotateX(2deg) rotateY(-2deg);
+            box-shadow:
+                0 24px 55px rgba(15, 23, 42, .16),
+                0 0 35px rgba(10, 132, 255, .08);
+        }
+
+        .glass-card::after,
+        .stat-card::after,
+        .service-card::after {
+            content: "";
+            position: absolute;
+            width: 170px;
+            height: 170px;
+            top: -85px;
+            left: -85px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                rgba(255,255,255,.30) 0%,
+                rgba(73,184,255,.10) 35%,
+                transparent 70%
+            );
+            opacity: 0;
+            pointer-events: none;
+            transform: translateZ(30px);
+            transition: opacity .35s ease;
+        }
+
+        .glass-card:hover::after,
+        .stat-card:hover::after,
+        .service-card:hover::after {
+            opacity: 1;
+        }
+
+        .glass-card i,
+        .stat-card i,
+        .service-card i {
+            transform-style: preserve-3d;
+            transition: transform .35s cubic-bezier(.2,.7,.2,1);
+        }
+
+        .glass-card:hover i,
+        .stat-card:hover i,
+        .service-card:hover i {
+            transform: translateZ(30px) rotateY(-7deg) rotateX(4deg);
+        }
+
+        @media (max-width: 991.98px) {
+            .about-main-image,
+            .glass-card,
+            .stat-card,
+            .service-card {
+                transform: none !important;
+            }
+
+            .glass-card > *,
+            .stat-card > *,
+            .service-card > * {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .about-main-image,
+            .glass-card,
+            .stat-card,
+            .service-card {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- Navbar -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navigation principale">
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold" href="/index.html">
                 HYDA SERVICES
             </a>
 
@@ -100,13 +232,13 @@
                  <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="/index.html">
+                        <a class="nav-link" href="/index.html">
                             Accueil
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="/about.html">
+                        <a class="nav-link active" href="/about.html" aria-current="page">
                             À propos
                         </a>
                     </li>
@@ -173,6 +305,8 @@
 
     </nav>
 
+    <main>
+
     <!-- Header -->
 
     <section class="page-header">
@@ -200,14 +334,14 @@
                 <div class="col-lg-6 reveal">
 
                     <img src="images/about-company.jpg" alt="Technicien HYDA SERVICES en intervention à domicile"
-                        class="img-fluid rounded-5 shadow">
+                        class="img-fluid rounded-5 shadow about-main-image" loading="lazy" decoding="async">
 
                 </div>
 
                 <div class="col-lg-6 reveal">
 
                     <h2 class="mb-4">
-                        Redonner vie à vos textiles
+                        Redonner vie à vos textiles à domicile
                     </h2>
 
                     <p>
@@ -221,8 +355,8 @@
                     </p>
 
                     <p>
-                        Basés à Garges-lès-Gonesse, nous intervenons rapidement dans tout le Val-d'Oise et en
-                        Île-de-France.
+                        Basés à Garges-lès-Gonesse, nous intervenons à domicile dans le Val-d'Oise et en Île-de-France, notamment à
+                        Sarcelles, Gonesse et Villiers-le-Bel.
                     </p>
 
                     <div class="row mt-4 g-3">
@@ -267,13 +401,13 @@
 
     <!-- Valeurs -->
 
-    <section class="stats-section">
+    <section class="stats-section" aria-labelledby="engagements-title">
 
         <div class="container">
 
             <div class="text-center text-white mb-5">
 
-                <h2>Nos engagements</h2>
+                <h2 id="engagements-title">Nos engagements</h2>
 
             </div>
 
@@ -347,7 +481,7 @@
 
             <div class="text-center mb-5">
 
-                <h2>Nos zones d'intervention</h2>
+                <h2 id="zones-title">Nos zones d’intervention pour le nettoyage à domicile</h2>
 
                 <p class="text-muted">
                     Nous intervenons rapidement dans le Val-d'Oise et dans toute l'Île-de-France.
@@ -403,7 +537,7 @@
 
             <div class="d-flex flex-wrap justify-content-center gap-3">
 
-                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-4">
+                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
 
                     Demander un devis
 
@@ -422,6 +556,8 @@
         </div>
 
     </section>
+
+    </main>
 
     <!-- Footer -->
 
@@ -478,7 +614,7 @@
 
     <!-- WhatsApp -->
 
-    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank"
+    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
         aria-label="Contacter HYDA SERVICES sur WhatsApp">
 
         <i class="bi bi-whatsapp"></i>

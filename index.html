@@ -8,9 +8,13 @@
     <title>Nettoyage canapé, matelas et tapis à Garges-lès-Gonesse | HYDA SERVICES</title>
 
     <meta name="description"
-        content="HYDA SERVICES réalise le nettoyage de canapés, matelas, tapis, fauteuils et sièges automobiles à Garges-lès-Gonesse, dans le Val-d'Oise et en Île-de-France. Devis gratuit et intervention à domicile.">
+        content="HYDA SERVICES propose le nettoyage professionnel à domicile de canapés, matelas, tapis, fauteuils et intérieurs automobiles à Garges-lès-Gonesse, Sarcelles, Gonesse et dans le Val-d'Oise. Devis gratuit.">
 
     <meta name="author" content="HYDA SERVICES">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="geo.region" content="FR-95">
+    <meta name="geo.placename" content="Garges-lès-Gonesse">
 
     <link rel="canonical" href="https://www.hydaservices.fr/">
 
@@ -26,7 +30,16 @@
 
     <meta property="og:url" content="https://www.hydaservices.fr/">
 
-    <meta property="og:image" content="https://www.hydaservices.fr/images/hero-cleaning.webp">
+    <meta property="og:image" content="https://www.hydaservices.fr/images/hero-cleaning.jpg">
+
+    <meta property="og:image:alt" content="HYDA SERVICES - Nettoyage professionnel à domicile">
+    <meta property="og:site_name" content="HYDA SERVICES">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HYDA SERVICES - Nettoyage professionnel à domicile">
+    <meta name="twitter:description" content="Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.">
+    <meta name="twitter:image" content="https://www.hydaservices.fr/images/hero-cleaning.jpg">
 
 
     <!-- Bootstrap 5 -->
@@ -57,6 +70,14 @@
       "name": "HYDA SERVICES",
       "url": "https://www.hydaservices.fr/",
       "telephone": "+33672519938",
+      "priceRange": "€€",
+      "serviceType": [
+        "Nettoyage de canapés",
+        "Nettoyage de matelas",
+        "Nettoyage de tapis",
+        "Nettoyage de fauteuils",
+        "Nettoyage intérieur automobile"
+      ],
       "email": "hydaservices@gmail.com",
       "address": {
         "@type": "PostalAddress",
@@ -77,13 +98,172 @@
     }
     </script>
 
+
+    <!-- Effets 3D premium pour la page d'accueil -->
+    <style>
+
+        .hero-3d-scene {
+            perspective: 1200px;
+        }
+
+        .hero-3d-scene > [class*="col-"] {
+            transform-style: preserve-3d;
+        }
+        .service-card,
+        .pricing-card,
+        .testimonial-card,
+        .hero-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform .18s ease-out,
+                box-shadow .35s ease,
+                border-color .35s ease;
+        }
+
+        .service-card > *,
+        .pricing-card > *,
+        .testimonial-card > *,
+        .hero-card > * {
+            transform: translateZ(18px);
+        }
+
+        .service-icon,
+        .icon-box {
+            transform-style: preserve-3d;
+            transition:
+                transform .35s cubic-bezier(.2,.7,.2,1),
+                filter .35s ease;
+        }
+
+        .service-card:hover .service-icon,
+        .service-card:hover .icon-box {
+            transform: translateZ(32px) rotateY(-6deg) rotateX(4deg);
+            filter: drop-shadow(0 12px 18px rgba(10,132,255,.20));
+        }
+
+        .pricing-card .price {
+            transform: translateZ(28px);
+            text-shadow: 0 10px 22px rgba(10,132,255,.16);
+        }
+
+        .btn-primary-custom,
+        .btn-outline-light,
+        .btn-light {
+            transform-style: preserve-3d;
+            transition:
+                transform .25s cubic-bezier(.2,.7,.2,1),
+                box-shadow .25s ease,
+                background .25s ease;
+        }
+
+        .btn-primary-custom:hover,
+        .btn-outline-light:hover,
+        .btn-light:hover {
+            transform: translateY(-3px) translateZ(8px);
+        }
+
+        .service-card::after,
+        .pricing-card::after,
+        .testimonial-card::after,
+        .hero-card::after {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            top: -95px;
+            left: -95px;
+            border-radius: 50%;
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(255,255,255,.30) 0%,
+                    rgba(73,184,255,.10) 35%,
+                    transparent 70%
+                );
+            pointer-events: none;
+            opacity: 0;
+            transform: translateZ(45px);
+            transition: opacity .35s ease;
+        }
+
+        .service-card:hover::after,
+        .pricing-card:hover::after,
+        .testimonial-card:hover::after,
+        .hero-card:hover::after {
+            opacity: 1;
+        }
+
+        .hero-card {
+            perspective: 900px;
+        }
+
+        @media (max-width: 991.98px) {
+            .service-card,
+            .pricing-card,
+            .testimonial-card,
+            .hero-card {
+                transform: none !important;
+            }
+
+            .service-card > *,
+            .pricing-card > *,
+            .testimonial-card > *,
+            .hero-card > * {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .service-card,
+            .pricing-card,
+            .testimonial-card,
+            .hero-card,
+            .btn-primary-custom,
+            .btn-outline-light,
+            .btn-light {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+
+        /* Correction des badges "Le plus demandé" / "Recommandée" */
+        .pricing-card > .popular-badge {
+            top: 14px;
+            left: 50%;
+            z-index: 20;
+            transform: translateX(-50%) translateZ(42px) !important;
+            padding: 9px 22px;
+            min-width: max-content;
+            white-space: nowrap;
+            border-radius: 0 0 16px 16px;
+            font-size: .82rem;
+            line-height: 1.2;
+            box-shadow: 0 10px 24px rgba(10,132,255,.22);
+        }
+
+        .pricing-card > .popular-badge::after {
+            content: "";
+            position: absolute;
+            left: 10px;
+            right: 10px;
+            bottom: -4px;
+            height: 4px;
+            border-radius: 0 0 10px 10px;
+            background: rgba(255,255,255,.14);
+        }
+
+    </style>
+
 </head>
 
 <body>
 
     <!-- Navbar -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navigation principale">
 
         <div class="container">
 
@@ -176,6 +356,8 @@
 
     </nav>
 
+    <main>
+
     <!-- Hero -->
 
     <header class="hero-section">
@@ -184,7 +366,7 @@
 
         <div class="container">
 
-            <div class="row align-items-center min-vh-100">
+            <div class="row align-items-center min-vh-100 hero-3d-scene">
 
                 <div class="col-lg-7 text-white">
 
@@ -194,21 +376,21 @@
                     </span>
 
                     <h1 class="display-3 fw-bold mt-4">
-                        Nettoyage de canapés, matelas et tapis
+                        Nettoyage professionnel de canapés, matelas et tapis à domicile
                     </h1>
 
                     <p class="lead mt-4 mb-5">
-                        HYDA SERVICES intervient à domicile dans le Val-d'Oise pour le nettoyage de canapés, matelas,
-                        tapis, fauteuils, coussins et automobiles.
+                        HYDA SERVICES intervient à domicile à Garges-lès-Gonesse et dans le Val-d'Oise pour le nettoyage
+                        professionnel de canapés, matelas, tapis, fauteuils, coussins et intérieurs automobiles.
                     </p>
 
                     <div class="d-flex flex-wrap gap-3">
 
-                        <a href="contact.html" class="btn btn-primary-custom btn-lg">
+                        <a href="/contact.html" class="btn btn-primary-custom btn-lg">
                             Demander un devis
                         </a>
 
-                        <a href="services-maison.html" class="btn btn-outline-light btn-lg">
+                        <a href="/services-maison.html" class="btn btn-outline-light btn-lg">
                             Découvrir nos services
                         </a>
 
@@ -274,14 +456,14 @@
 
     <!-- Tarifs -->
 
-    <section class="pricing-section py-5">
+    <section class="pricing-section py-5" aria-labelledby="tarifs-maison-title">
 
         <div class="container">
 
             <div class="text-center mb-5 reveal">
 
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="tarifs-maison-title">
                     Nos tarifs de nettoyage à domicile
                 </h2>
 
@@ -312,7 +494,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -325,12 +507,6 @@
                 <div class="col-md-6 col-lg-4">
 
                     <div class="pricing-card featured reveal">
-
-                        <span class="popular-badge">
-
-                            Le plus demandé
-
-                        </span>
 
                         <h3>Canapé 2/3 places</h3>
 
@@ -345,7 +521,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -372,7 +548,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -399,7 +575,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -426,7 +602,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -453,7 +629,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -466,7 +642,7 @@
             </div>
 
             <div class="text-center mt-4">
-                <a href="services-maison.html" class="btn btn-primary-custom">
+                <a href="/services-maison.html" class="btn btn-primary-custom">
                     Savoir plus
                 </a>
             </div>
@@ -486,15 +662,15 @@
 
     <!-- Tarifs auto -->
 
-    <section class="pricing-section py-5">
+    <section class="pricing-section py-5" aria-labelledby="tarifs-auto-title">
 
         <div class="container">
 
             <div class="section-title text-center reveal">
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="tarifs-auto-title">
 
-                    Tarifs nettoyage intérieur automobile
+                    Tarifs du nettoyage intérieur automobile à domicile
 
                 </h2>
 
@@ -533,7 +709,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Réserver
 
@@ -547,11 +723,6 @@
 
                     <div class="pricing-card featured reveal">
 
-                        <span class="popular-badge">
-
-                            Recommandée
-
-                        </span>
 
                         <h3>Formule Premium</h3>
 
@@ -576,7 +747,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Réserver
 
@@ -589,7 +760,7 @@
             </div>
 
             <div class="text-center mt-4">
-                <a href="services-automobile.html" class="btn btn-primary-custom">
+                <a href="/services-automobile.html" class="btn btn-primary-custom">
                     Savoir plus
                 </a>
             </div>
@@ -718,7 +889,7 @@
             <div class="section-title text-center reveal">
 
                 <h2>
-                    Nos prestations
+                    Nos prestations de nettoyage à domicile
                 </h2>
 
                 <p class="text-muted">
@@ -745,7 +916,7 @@
 
                         </p>
 
-                        <a href="services-maison.html" class="btn btn-primary-custom mt-3">
+                        <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
 
                             Découvrir
 
@@ -769,7 +940,7 @@
 
                         </p>
 
-                        <a href="services-maison.html" class="btn btn-primary-custom mt-3">
+                        <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
 
                             Découvrir
 
@@ -793,7 +964,7 @@
 
                         </p>
 
-                        <a href="services-automobile.html" class="btn btn-primary-custom mt-3">
+                        <a href="/services-automobile.html" class="btn btn-primary-custom mt-3">
 
                             Découvrir
 
@@ -915,13 +1086,13 @@
             <div class="text-center mt-5">
 
                 <a href="https://www.google.com/search?client=opera-gx&hs=jaH&sca_esv=f39b2fa0409e051b&sxsrf=APpeQnvoFvnD5KCCynGz7bEeBySBNaFGQg:1783377114814&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_3wr_xSUO_2jB4Ie2BxjIBx_gg_od9Rd9sfggel8RhctKyQtEOjAnZ59vqDGE_jGrEsYLoeKd8i4NjmMBX_g197xKLKT&q=Hyda+services+Avis&sa=X&ved=2ahUKEwiC_7a7jb-VAxVdaqQEHW1QGz0Q0bkNegQIRBAH&biw=2003&bih=998&dpr=1.25"
-                    target="_blank" class="btn btn-primary-custom me-3">
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary-custom me-3">
 
                     Laisser un avis
 
                 </a>
 
-                <a href="https://www.google.com/search?q=HYDA+SERVICES+Garges+lès+Gonesse" target="_blank"
+                <a href="https://www.google.com/search?q=HYDA+SERVICES+Garges+lès+Gonesse" target="_blank" rel="noopener noreferrer"
                     class="btn btn-outline-primary">
 
                     Voir tous les avis
@@ -950,7 +1121,7 @@
 
             <div class="d-flex flex-wrap justify-content-center gap-3">
 
-                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-4">
+                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
 
                     Demander un devis
 
@@ -970,6 +1141,8 @@
 
     </section>
 
+    </main>
+
     <!-- Footer -->
 
     <footer class="footer">
@@ -983,7 +1156,7 @@
                     <h4>HYDA SERVICES</h4>
 
                     <p>
-                        Nettoyage de canapés, matelas, tapis et fauteuils à domicile.
+                        Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.
                     </p>
 
                 </div>
@@ -1024,7 +1197,7 @@
     </footer>
     <!-- WhatsApp -->
 
-    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank"
+    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
         aria-label="Contacter HYDA SERVICES sur WhatsApp">
 
         <i class="bi bi-whatsapp"></i>

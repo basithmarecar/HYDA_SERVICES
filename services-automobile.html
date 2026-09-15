@@ -36,17 +36,161 @@
     <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="/assets/icons/site.webmanifest">
 
+
+    <!-- Données structurées -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CleaningService",
+      "name": "HYDA SERVICES - Clean Car 95",
+      "url": "https://www.hydaservices.fr/services-automobile.html",
+      "telephone": "+33672519938",
+      "email": "hydaservices@gmail.com",
+      "priceRange": "€€",
+      "serviceType": [
+        "Nettoyage intérieur automobile",
+        "Nettoyage de sièges de voiture",
+        "Nettoyage de tapis et moquettes automobiles",
+        "Nettoyage vapeur automobile"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "9 rue François Mansart",
+        "postalCode": "95140",
+        "addressLocality": "Garges-lès-Gonesse",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        "Garges-lès-Gonesse",
+        "Sarcelles",
+        "Gonesse",
+        "Arnouville",
+        "Val-d'Oise",
+        "Île-de-France"
+      ]
+    }
+    </script>
+
+
+    <!-- Effets 3D premium -->
+    <style>
+        .pricing-card,
+        .service-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform .18s ease-out,
+                box-shadow .35s ease,
+                border-color .35s ease;
+        }
+
+        .pricing-card > *,
+        .service-card > * {
+            transform: translateZ(18px);
+        }
+
+        .pricing-card .price {
+            transform: translateZ(30px);
+            text-shadow: 0 10px 24px rgba(10,132,255,.16);
+        }
+
+        .service-icon {
+            transform-style: preserve-3d;
+            transition:
+                transform .35s cubic-bezier(.2,.7,.2,1),
+                filter .35s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: translateZ(34px) rotateY(-7deg) rotateX(4deg);
+            filter: drop-shadow(0 12px 18px rgba(10,132,255,.20));
+        }
+
+        .pricing-card:hover,
+        .service-card:hover {
+            box-shadow:
+                0 28px 60px rgba(15,23,42,.16),
+                0 0 35px rgba(10,132,255,.08);
+        }
+
+        .pricing-card::after,
+        .service-card::after {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            top: -95px;
+            left: -95px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                rgba(255,255,255,.30) 0%,
+                rgba(73,184,255,.10) 35%,
+                transparent 70%
+            );
+            opacity: 0;
+            pointer-events: none;
+            transform: translateZ(45px);
+            transition: opacity .35s ease;
+        }
+
+        .pricing-card:hover::after,
+        .service-card:hover::after {
+            opacity: 1;
+        }
+
+        .btn-primary-custom,
+        .btn-outline-light,
+        .btn-light {
+            transform-style: preserve-3d;
+            transition:
+                transform .25s cubic-bezier(.2,.7,.2,1),
+                box-shadow .25s ease;
+        }
+
+        .btn-primary-custom:hover,
+        .btn-outline-light:hover,
+        .btn-light:hover {
+            transform: translateY(-3px) translateZ(8px);
+        }
+
+        @media (max-width: 991.98px) {
+            .pricing-card,
+            .service-card {
+                transform: none !important;
+            }
+
+            .pricing-card > *,
+            .service-card > * {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .pricing-card,
+            .service-card,
+            .btn-primary-custom,
+            .btn-outline-light,
+            .btn-light {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- Navbar -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navigation principale">
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold" href="/index.html">
                 HYDA SERVICES
             </a>
 
@@ -62,7 +206,7 @@
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="/index.html">
+                        <a class="nav-link" href="/index.html">
                             Accueil
                         </a>
                     </li>
@@ -135,6 +279,8 @@
 
     </nav>
 
+    <main>
+
     <!-- Header -->
 
     <section class="page-header">
@@ -145,7 +291,7 @@
 
             <p class="lead mt-3">
 
-                Clean Car 95 by HYDA SERVICES intervient à Garges-lès-Gonesse et dans tout le Val-d'Oise.
+                Clean Car 95 by HYDA SERVICES intervient à domicile à Garges-lès-Gonesse, Sarcelles, Gonesse, Arnouville et dans tout le Val-d'Oise.
 
             </p>
 
@@ -155,15 +301,15 @@
 
     <!-- Tarifs -->
 
-    <section class="pricing-section py-5">
+    <section class="pricing-section py-5" aria-labelledby="tarifs-auto-title">
 
         <div class="container">
 
             <div class="section-title text-center reveal">
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="tarifs-auto-title">
 
-                    Tarifs nettoyage intérieur automobile
+                    Tarifs du nettoyage intérieur automobile à domicile
 
                 </h2>
 
@@ -202,7 +348,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Réserver
 
@@ -215,12 +361,6 @@
                 <div class="col-lg-5">
 
                     <div class="pricing-card featured reveal">
-
-                        <span class="popular-badge">
-
-                            Recommandée
-
-                        </span>
 
                         <h3>Formule Premium</h3>
 
@@ -245,7 +385,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Réserver
 
@@ -270,16 +410,16 @@
     </section>
     <!-- Introduction -->
 
-    <section>
+    <section aria-labelledby="presentation-auto-title">
 
         <div class="container text-center">
 
             <div class="section-title reveal">
 
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="presentation-auto-title">
 
-                    Redonnez une seconde jeunesse à votre véhicule
+                    Nettoyage intérieur automobile professionnel à domicile
 
                 </h2>
 
@@ -438,7 +578,7 @@
 
             <div class="d-flex flex-wrap justify-content-center gap-3">
 
-                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-4">
+                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
 
                     Demander un devis
 
@@ -457,6 +597,8 @@
         </div>
 
     </section>
+
+    </main>
 
     <!-- Footer -->
 
@@ -518,7 +660,7 @@
 
     <!-- WhatsApp -->
 
-    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank"
+    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
         aria-label="Contacter HYDA SERVICES sur WhatsApp">
 
         <i class="bi bi-whatsapp"></i>

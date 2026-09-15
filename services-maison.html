@@ -9,9 +9,13 @@
     <title>Nettoyage canapé, matelas et tapis à Garges-lès-Gonesse | HYDA SERVICES</title>
 
     <meta name="description"
-        content="HYDA SERVICES réalise le nettoyage de canapés, matelas, tapis, fauteuils, poufs et coussins à domicile à Garges-lès-Gonesse, dans le Val-d'Oise et en Île-de-France.">
+        content="HYDA SERVICES propose le nettoyage professionnel à domicile de canapés, matelas, tapis, fauteuils, poufs, coussins et textiles à Garges-lès-Gonesse, Sarcelles, Gonesse et dans le Val-d'Oise.">
 
     <meta name="author" content="HYDA SERVICES">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="geo.region" content="FR-95">
+    <meta name="geo.placename" content="Garges-lès-Gonesse">
 
     <link rel="canonical" href="https://www.hydaservices.fr/services-maison.html">
 
@@ -27,7 +31,15 @@
 
     <meta property="og:url" content="https://www.hydaservices.fr/services-maison.html">
 
-    <meta property="og:image" content="https://www.hydaservices.fr/images/hero-cleaning.webp">
+    <meta property="og:image" content="https://www.hydaservices.fr/images/hero-cleaning.jpg">
+    <meta property="og:image:alt" content="HYDA SERVICES - Nettoyage professionnel de textiles à domicile">
+    <meta property="og:site_name" content="HYDA SERVICES">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nettoyage de canapés, matelas et tapis à domicile | HYDA SERVICES">
+    <meta name="twitter:description" content="Nettoyage professionnel de textiles à domicile à Garges-lès-Gonesse et dans le Val-d'Oise. Canapés, matelas, tapis, fauteuils et plus.">
+    <meta name="twitter:image" content="https://www.hydaservices.fr/images/hero-cleaning.jpg">
 
 
     <!-- Bootstrap 5 -->
@@ -74,17 +86,174 @@
     }
     </script>
 
+
+    <!-- Données structurées FAQ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien de temps dure le séchage ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le temps de séchage varie entre 4 et 8 heures selon le textile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Intervenez-vous à domicile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, HYDA SERVICES intervient à domicile à Garges-lès-Gonesse, dans le Val-d'Oise et en Île-de-France."
+          }
+        }
+      ]
+    }
+    </script>
+
+
+    <!-- Effets 3D premium -->
+    <style>
+        .pricing-card,
+        .service-card,
+        .stat-card {
+            transform-style: preserve-3d;
+            will-change: transform;
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform .18s ease-out,
+                box-shadow .35s ease,
+                border-color .35s ease;
+        }
+
+        .pricing-card > *,
+        .service-card > *,
+        .stat-card > * {
+            transform: translateZ(18px);
+        }
+
+        .pricing-card .price,
+        .price-highlight {
+            transform: translateZ(30px);
+            text-shadow: 0 10px 24px rgba(10,132,255,.16);
+        }
+
+        .pricing-card:hover,
+        .service-card:hover,
+        .stat-card:hover {
+            box-shadow:
+                0 28px 60px rgba(15,23,42,.16),
+                0 0 35px rgba(10,132,255,.08);
+        }
+
+        .service-icon {
+            transform-style: preserve-3d;
+            transition: transform .35s cubic-bezier(.2,.7,.2,1);
+        }
+
+        .service-card:hover .service-icon {
+            transform: translateZ(34px) rotateY(-7deg) rotateX(4deg);
+        }
+
+        .pricing-card::after,
+        .service-card::after,
+        .stat-card::after {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            top: -95px;
+            left: -95px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                rgba(255,255,255,.30) 0%,
+                rgba(73,184,255,.10) 35%,
+                transparent 70%
+            );
+            opacity: 0;
+            pointer-events: none;
+            transform: translateZ(45px);
+            transition: opacity .35s ease;
+        }
+
+        .pricing-card:hover::after,
+        .service-card:hover::after,
+        .stat-card:hover::after {
+            opacity: 1;
+        }
+
+        .btn-primary-custom,
+        .btn-outline-light,
+        .btn-light {
+            transform-style: preserve-3d;
+            transition:
+                transform .25s cubic-bezier(.2,.7,.2,1),
+                box-shadow .25s ease;
+        }
+
+        .btn-primary-custom:hover,
+        .btn-outline-light:hover,
+        .btn-light:hover {
+            transform: translateY(-3px) translateZ(8px);
+        }
+
+        /* Badge "Le plus demandé" */
+        .pricing-card > .popular-badge {
+            top: 14px;
+            left: 50%;
+            z-index: 20;
+            transform: translateX(-50%) translateZ(42px) !important;
+            padding: 9px 22px;
+            min-width: max-content;
+            white-space: nowrap;
+            border-radius: 0 0 16px 16px;
+            font-size: .82rem;
+            line-height: 1.2;
+            box-shadow: 0 10px 24px rgba(10,132,255,.22);
+        }
+
+        @media (max-width: 991.98px) {
+            .pricing-card,
+            .service-card,
+            .stat-card {
+                transform: none !important;
+            }
+
+            .pricing-card > *,
+            .service-card > *,
+            .stat-card > * {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .pricing-card,
+            .service-card,
+            .stat-card,
+            .btn-primary-custom,
+            .btn-outline-light,
+            .btn-light {
+                transition: none !important;
+                transform: none !important;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- Navbar -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav" aria-label="Navigation principale">
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
+            <a class="navbar-brand fw-bold" href="/index.html">
                 HYDA SERVICES
             </a>
 
@@ -100,7 +269,7 @@
                  <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="/index.html">
+                        <a class="nav-link" href="/index.html">
                             Accueil
                         </a>
                     </li>
@@ -113,7 +282,7 @@
 
                     <li class="nav-item dropdown">
 
-                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button"
+                        <a class="nav-link dropdown-toggle active" href="#" id="servicesDropdown" role="button"
                             data-bs-toggle="dropdown" aria-expanded="false">
 
                             Services
@@ -173,17 +342,35 @@
 
     </nav>
 
+    <main>
+
     <!-- Header -->
 
     <section class="page-header">
 
         <div class="container text-center">
 
-            <h1>Nettoyage de canapés, matelas et tapis à domicile</h1>
+            <span class="hero-badge">
+                <i class="bi bi-stars me-2"></i>
+                Nettoyage professionnel à domicile
+            </span>
+
+            <h1 class="mt-4">Nettoyage de canapés, matelas et tapis à domicile</h1>
 
             <p class="lead mt-3">
                 Intervention rapide à Garges-lès-Gonesse, dans le Val-d'Oise et partout en Île-de-France.
             </p>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                <a href="/calandrier.html" class="btn btn-primary-custom btn-lg rounded-pill px-4">
+                    <i class="bi bi-calendar-check me-2"></i>
+                    Réserver mon créneau
+                </a>
+                <a href="/contact.html" class="btn btn-outline-light btn-lg rounded-pill px-4">
+                    <i class="bi bi-chat-dots me-2"></i>
+                    Demander un devis
+                </a>
+            </div>
 
         </div>
 
@@ -191,15 +378,19 @@
 
     <!-- Tarifs -->
 
-    <section class="pricing-section py-5">
+    <section class="pricing-section py-5" aria-labelledby="tarifs-maison-title">
 
         <div class="container">
 
             <div class="text-center mb-5 reveal">
 
+                <span class="section-badge">
+                    <i class="bi bi-tag me-1"></i>
+                    Tarifs transparents
+                </span>
 
-                <h2 class="mt-4">
-                    Nos tarifs de nettoyage à domicile
+                <h2 class="mt-4" id="tarifs-maison-title">
+                    Nos tarifs de nettoyage textile à domicile
                 </h2>
 
                 <p class="text-muted mt-3">
@@ -218,7 +409,7 @@
 
                         <h3>Nettoyage fauteuil</h3>
 
-                        <div class="price">40€</div>
+                        <div class="price price-highlight">40€</div>
 
                         <ul>
 
@@ -229,7 +420,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -243,15 +434,10 @@
 
                     <div class="pricing-card featured reveal">
 
-                        <span class="popular-badge">
-
-                            Le plus demandé
-
-                        </span>
 
                         <h3>Canapé 2/3 places</h3>
 
-                        <div class="price">60€</div>
+                        <div class="price price-highlight">60€</div>
 
                         <ul>
 
@@ -262,7 +448,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -278,7 +464,7 @@
 
                         <h3>Canapé 4/5 places</h3>
 
-                        <div class="price">70€</div>
+                        <div class="price price-highlight">70€</div>
 
                         <ul>
 
@@ -289,7 +475,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -305,7 +491,7 @@
 
                         <h3>Canapé en U</h3>
 
-                        <div class="price">80€</div>
+                        <div class="price price-highlight">80€</div>
 
                         <ul>
 
@@ -316,7 +502,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -332,7 +518,7 @@
 
                         <h3>Nettoyage pouf</h3>
 
-                        <div class="price">19€</div>
+                        <div class="price price-highlight">19€</div>
 
                         <ul>
 
@@ -343,7 +529,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -359,7 +545,7 @@
 
                         <h3>Chaise</h3>
 
-                        <div class="price">15€</div>
+                        <div class="price price-highlight">15€</div>
 
                         <ul>
 
@@ -370,7 +556,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -385,7 +571,7 @@
 
                         <h3>Nettoyage terrasse</h3>
 
-                        <div class="price">6€/m²</div>
+                        <div class="price price-highlight">6€/m²</div>
 
                         <ul>
 
@@ -396,7 +582,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -411,7 +597,7 @@
 
                         <h3>Nettoyage fin de chantier</h3>
 
-                        <div class="price">10€/m²</div>
+                        <div class="price price-highlight">10€/m²</div>
 
                         <ul>
 
@@ -422,7 +608,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -437,7 +623,7 @@
 
                         <h3>Nettoyage locaux et habitations</h3>
 
-                        <div class="price">4€/m²</div>
+                        <div class="price price-highlight">4€/m²</div>
 
                         <ul>
 
@@ -448,7 +634,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -463,7 +649,7 @@
 
                         <h3>Matelas 2 places</h3>
 
-                        <div class="price">70€</div>
+                        <div class="price price-highlight">70€</div>
 
                         <ul>
 
@@ -474,7 +660,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -489,7 +675,7 @@
 
                         <h3>Matelas 1 place</h3>
 
-                        <div class="price">50€</div>
+                        <div class="price price-highlight">50€</div>
 
                         <ul>
 
@@ -500,7 +686,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -515,7 +701,7 @@
 
                         <h3>Matelas bébé</h3>
 
-                        <div class="price">40€</div>
+                        <div class="price price-highlight">40€</div>
 
                         <ul>
 
@@ -526,7 +712,7 @@
 
                         </ul>
 
-                        <a href="calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
                             Je réserve
 
@@ -557,16 +743,16 @@
              NOS SERVICES
     ========================= -->
 
-    <section class="pb-5">
+    <section class="pb-5" aria-labelledby="services-maison-title">
 
         <div class="container">
 
             <div class="text-center mb-5 reveal">
 
 
-                <h2 class="mt-4">
+                <h2 class="mt-4" id="services-maison-title">
 
-                    Des solutions de nettoyage adaptées à tous vos besoins
+                    Nos services de nettoyage textile à domicile
 
                 </h2>
 
@@ -950,7 +1136,7 @@
 
                     <h3 class="accordion-header">
 
-                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
 
                             Combien de temps dure le séchage ?
 
@@ -972,7 +1158,7 @@
 
                     <h3 class="accordion-header">
 
-                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
 
                             Intervenez-vous à domicile ?
 
@@ -1013,7 +1199,7 @@
 
             <div class="d-flex flex-wrap justify-content-center gap-3">
 
-                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-4">
+                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
 
                     Demander un devis
 
@@ -1032,6 +1218,8 @@
         </div>
 
     </section>
+
+    </main>
 
     <!-- Footer -->
 
@@ -1088,7 +1276,7 @@
 
     <!-- WhatsApp -->
 
-    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank"
+    <a href="https://wa.me/33672519938" class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
         aria-label="Contacter HYDA SERVICES sur WhatsApp">
 
         <i class="bi bi-whatsapp"></i>
