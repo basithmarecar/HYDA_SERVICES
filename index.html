@@ -38,7 +38,8 @@
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="HYDA SERVICES - Nettoyage professionnel à domicile">
-    <meta name="twitter:description" content="Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.">
+    <meta name="twitter:description"
+        content="Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.">
     <meta name="twitter:image" content="https://www.hydaservices.fr/images/hero-cleaning.jpg">
 
 
@@ -101,14 +102,14 @@
 
     <!-- Effets 3D premium pour la page d'accueil -->
     <style>
-
         .hero-3d-scene {
             perspective: 1200px;
         }
 
-        .hero-3d-scene > [class*="col-"] {
+        .hero-3d-scene>[class*="col-"] {
             transform-style: preserve-3d;
         }
+
         .service-card,
         .pricing-card,
         .testimonial-card,
@@ -123,10 +124,10 @@
                 border-color .35s ease;
         }
 
-        .service-card > *,
-        .pricing-card > *,
-        .testimonial-card > *,
-        .hero-card > * {
+        .service-card>*,
+        .pricing-card>*,
+        .testimonial-card>*,
+        .hero-card>* {
             transform: translateZ(18px);
         }
 
@@ -134,19 +135,19 @@
         .icon-box {
             transform-style: preserve-3d;
             transition:
-                transform .35s cubic-bezier(.2,.7,.2,1),
+                transform .35s cubic-bezier(.2, .7, .2, 1),
                 filter .35s ease;
         }
 
         .service-card:hover .service-icon,
         .service-card:hover .icon-box {
             transform: translateZ(32px) rotateY(-6deg) rotateX(4deg);
-            filter: drop-shadow(0 12px 18px rgba(10,132,255,.20));
+            filter: drop-shadow(0 12px 18px rgba(10, 132, 255, .20));
         }
 
         .pricing-card .price {
             transform: translateZ(28px);
-            text-shadow: 0 10px 22px rgba(10,132,255,.16);
+            text-shadow: 0 10px 22px rgba(10, 132, 255, .16);
         }
 
         .btn-primary-custom,
@@ -154,7 +155,7 @@
         .btn-light {
             transform-style: preserve-3d;
             transition:
-                transform .25s cubic-bezier(.2,.7,.2,1),
+                transform .25s cubic-bezier(.2, .7, .2, 1),
                 box-shadow .25s ease,
                 background .25s ease;
         }
@@ -177,12 +178,10 @@
             left: -95px;
             border-radius: 50%;
             background:
-                radial-gradient(
-                    circle,
-                    rgba(255,255,255,.30) 0%,
-                    rgba(73,184,255,.10) 35%,
-                    transparent 70%
-                );
+                radial-gradient(circle,
+                    rgba(255, 255, 255, .30) 0%,
+                    rgba(73, 184, 255, .10) 35%,
+                    transparent 70%);
             pointer-events: none;
             opacity: 0;
             transform: translateZ(45px);
@@ -201,6 +200,7 @@
         }
 
         @media (max-width: 991.98px) {
+
             .service-card,
             .pricing-card,
             .testimonial-card,
@@ -208,15 +208,16 @@
                 transform: none !important;
             }
 
-            .service-card > *,
-            .pricing-card > *,
-            .testimonial-card > *,
-            .hero-card > * {
+            .service-card>*,
+            .pricing-card>*,
+            .testimonial-card>*,
+            .hero-card>* {
                 transform: none;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .service-card,
             .pricing-card,
             .testimonial-card,
@@ -230,7 +231,7 @@
         }
 
         /* Correction des badges "Le plus demandé" / "Recommandée" */
-        .pricing-card > .popular-badge {
+        .pricing-card>.popular-badge {
             top: 14px;
             left: 50%;
             z-index: 20;
@@ -241,10 +242,10 @@
             border-radius: 0 0 16px 16px;
             font-size: .82rem;
             line-height: 1.2;
-            box-shadow: 0 10px 24px rgba(10,132,255,.22);
+            box-shadow: 0 10px 24px rgba(10, 132, 255, .22);
         }
 
-        .pricing-card > .popular-badge::after {
+        .pricing-card>.popular-badge::after {
             content: "";
             position: absolute;
             left: 10px;
@@ -252,9 +253,8 @@
             bottom: -4px;
             height: 4px;
             border-radius: 0 0 10px 10px;
-            background: rgba(255,255,255,.14);
+            background: rgba(255, 255, 255, .14);
         }
-
     </style>
 
 </head>
@@ -358,85 +358,88 @@
 
     <main>
 
-    <!-- Hero -->
+        <!-- Hero -->
 
-    <header class="hero-section">
+        <header class="hero-section">
 
-        <div class="hero-overlay"></div>
+            <div class="hero-overlay"></div>
 
-        <div class="container">
+            <div class="container">
 
-            <div class="row align-items-center min-vh-100 hero-3d-scene">
+                <div class="row align-items-center min-vh-100 hero-3d-scene">
 
-                <div class="col-lg-7 text-white">
+                    <div class="col-lg-7 text-white">
 
-                    <span class="hero-badge">
-                        <i class="bi bi-stars"></i>
-                        Service premium à domicile en Île-de-France
-                    </span>
+                        <span class="hero-badge">
+                            <i class="bi bi-stars"></i>
+                            Service premium à domicile en Île-de-France
+                        </span>
 
-                    <h1 class="display-3 fw-bold mt-4">
-                        Nettoyage professionnel de canapés, matelas et tapis à domicile
-                    </h1>
+                        <h1 class="display-3 fw-bold mt-4">
+                            Nettoyage professionnel de canapés, matelas et tapis à domicile
+                        </h1>
 
-                    <p class="lead mt-4 mb-5">
-                        HYDA SERVICES intervient à domicile à Garges-lès-Gonesse et dans le Val-d'Oise pour le nettoyage
-                        professionnel de canapés, matelas, tapis, fauteuils, coussins et intérieurs automobiles.
-                    </p>
+                        <p class="lead mt-4 mb-5">
+                            HYDA SERVICES intervient à domicile à Garges-lès-Gonesse et dans le Val-d'Oise pour le
+                            nettoyage
+                            professionnel de canapés, matelas, tapis, fauteuils, coussins et intérieurs automobiles.
+                        </p>
 
-                    <div class="d-flex flex-wrap gap-3">
+                        <div class="d-flex flex-wrap gap-3">
 
-                        <a href="/contact.html" class="btn btn-primary-custom btn-lg">
-                            Demander un devis
-                        </a>
+                            <a href="/contact.html" class="btn btn-primary-custom btn-lg">
+                                Demander un devis
+                            </a>
 
-                        <a href="/services-maison.html" class="btn btn-outline-light btn-lg">
-                            Découvrir nos services
-                        </a>
+                            <a href="/services-maison.html" class="btn btn-outline-light btn-lg">
+                                Découvrir nos services
+                            </a>
+
+                        </div>
 
                     </div>
 
-                </div>
+                    <div class="col-lg-5 d-none d-lg-block">
 
-                <div class="col-lg-5 d-none d-lg-block">
+                        <div class="glass-card hero-card">
 
-                    <div class="glass-card hero-card">
+                            <div class="d-flex align-items-center mb-4">
 
-                        <div class="d-flex align-items-center mb-4">
+                                <div class="icon-box">
+                                    <i class="bi bi-shield-check"></i>
+                                </div>
 
-                            <div class="icon-box">
-                                <i class="bi bi-shield-check"></i>
+                                <div class="ms-3">
+                                    <h5 class="mb-0">Intervention rapide</h5>
+                                    <small>Professionnels qualifiés</small>
+                                </div>
+
                             </div>
 
-                            <div class="ms-3">
-                                <h5 class="mb-0">Intervention rapide</h5>
-                                <small>Professionnels qualifiés</small>
+                            <div class="d-flex align-items-center mb-4">
+
+                                <div class="icon-box">
+                                    <i class="bi bi-droplet-half"></i>
+                                </div>
+
+                                <div class="ms-3">
+                                    <h5 class="mb-0">Produits adaptés</h5>
+                                    <small>Respect des tissus</small>
+                                </div>
+
                             </div>
 
-                        </div>
+                            <div class="d-flex align-items-center">
 
-                        <div class="d-flex align-items-center mb-4">
+                                <div class="icon-box">
+                                    <i class="bi bi-emoji-smile"></i>
+                                </div>
 
-                            <div class="icon-box">
-                                <i class="bi bi-droplet-half"></i>
-                            </div>
+                                <div class="ms-3">
+                                    <h5 class="mb-0">Clients satisfaits</h5>
+                                    <small>Service haut de gamme</small>
+                                </div>
 
-                            <div class="ms-3">
-                                <h5 class="mb-0">Produits adaptés</h5>
-                                <small>Respect des tissus</small>
-                            </div>
-
-                        </div>
-
-                        <div class="d-flex align-items-center">
-
-                            <div class="icon-box">
-                                <i class="bi bi-emoji-smile"></i>
-                            </div>
-
-                            <div class="ms-3">
-                                <h5 class="mb-0">Clients satisfaits</h5>
-                                <small>Service haut de gamme</small>
                             </div>
 
                         </div>
@@ -447,699 +450,976 @@
 
             </div>
 
-        </div>
+        </header>
 
-    </header>
-
-    <!-- Le reste de votre fichier (services, statistiques, avis, FAQ, CTA, footer)
+        <!-- Le reste de votre fichier (services, statistiques, avis, FAQ, CTA, footer)
          peut rester identique pour le moment -->
 
-    <!-- Tarifs -->
+        <!-- Tarifs -->
 
-    <section class="pricing-section py-5" aria-labelledby="tarifs-maison-title">
+        <section class="pricing-section py-5" aria-labelledby="tarifs-maison-title">
 
-        <div class="container">
+            <div class="container">
 
-            <div class="text-center mb-5 reveal">
+                <div class="text-center mb-5 reveal">
 
 
-                <h2 class="mt-4" id="tarifs-maison-title">
-                    Nos tarifs de nettoyage à domicile
-                </h2>
+                    <h2 class="mt-4" id="tarifs-maison-title">
+                        Nos tarifs de nettoyage à domicile
+                    </h2>
 
-                <p class="text-muted mt-3">
+                    <p class="text-muted mt-3">
 
-                    Des prix transparents pour toutes vos prestations de nettoyage textile.
+                        Des prix transparents pour toutes vos prestations de nettoyage textile.
 
-                </p>
+                    </p>
 
-            </div>
+                </div>
 
-            <div class="row g-4">
+                <div class="row g-4">
 
-                <div class="col-md-6 col-lg-4">
+                    <div class="col-md-6 col-lg-4">
 
-                    <div class="pricing-card reveal">
+                        <div class="pricing-card reveal">
 
-                        <h3>Nettoyage fauteuil</h3>
+                            <h3>Nettoyage fauteuil</h3>
 
-                        <div class="price">40€</div>
+                            <div class="price">40€</div>
 
-                        <ul>
+                            <ul>
 
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage en profondeur
-                            </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage en profondeur
+                                </li>
 
-                        </ul>
+                            </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
-                            Je réserve
+                                Je réserve
 
-                        </a>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="pricing-card featured reveal">
+
+                            <h3>Canapé 2/3 places</h3>
+
+                            <div class="price">60€</div>
+
+                            <ul>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage en profondeur
+                                </li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Je réserve
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="pricing-card reveal">
+
+                            <h3>Canapé 4/5 places</h3>
+
+                            <div class="price">70€</div>
+
+                            <ul>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage en profondeur
+                                </li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Je réserve
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="pricing-card reveal">
+
+                            <h3>Canapé en U</h3>
+
+                            <div class="price">80€</div>
+
+                            <ul>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage complet
+                                </li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Je réserve
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="pricing-card reveal">
+
+                            <h3>Nettoyage pouf</h3>
+
+                            <div class="price">19€</div>
+
+                            <ul>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage en profondeur
+                                </li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Je réserve
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="pricing-card reveal">
+
+                            <h3>Chaise</h3>
+
+                            <div class="price">15€</div>
+
+                            <ul>
+
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Nettoyage des assises
+                                </li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Je réserve
+
+                            </a>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="pricing-card featured reveal">
-
-                        <h3>Canapé 2/3 places</h3>
-
-                        <div class="price">60€</div>
-
-                        <ul>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage en profondeur
-                            </li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Je réserve
-
-                        </a>
-
-                    </div>
-
+                <div class="text-center mt-4">
+                    <a href="/services-maison.html" class="btn btn-primary-custom">
+                        Savoir plus
+                    </a>
                 </div>
 
-                <div class="col-md-6 col-lg-4">
+                <div class="alert alert-info text-center mt-5">
 
-                    <div class="pricing-card reveal">
+                    <i class="bi bi-info-circle-fill me-2"></i>
 
-                        <h3>Canapé 4/5 places</h3>
-
-                        <div class="price">70€</div>
-
-                        <ul>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage en profondeur
-                            </li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Je réserve
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="pricing-card reveal">
-
-                        <h3>Canapé en U</h3>
-
-                        <div class="price">80€</div>
-
-                        <ul>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage complet
-                            </li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Je réserve
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="pricing-card reveal">
-
-                        <h3>Nettoyage pouf</h3>
-
-                        <div class="price">19€</div>
-
-                        <ul>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage en profondeur
-                            </li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Je réserve
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="pricing-card reveal">
-
-                        <h3>Chaise</h3>
-
-                        <div class="price">15€</div>
-
-                        <ul>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill"></i>
-                                Nettoyage des assises
-                            </li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Je réserve
-
-                        </a>
-
-                    </div>
+                    Les tarifs sont donnés à titre indicatif et peuvent varier selon l'état du textile et le niveau
+                    d'encrassement.
 
                 </div>
 
             </div>
 
-            <div class="text-center mt-4">
-                <a href="/services-maison.html" class="btn btn-primary-custom">
-                    Savoir plus
-                </a>
-            </div>
+        </section>
 
-            <div class="alert alert-info text-center mt-5">
+        <!-- Tarifs auto -->
 
-                <i class="bi bi-info-circle-fill me-2"></i>
+        <section class="pricing-section py-5" aria-labelledby="tarifs-auto-title">
 
-                Les tarifs sont donnés à titre indicatif et peuvent varier selon l'état du textile et le niveau
-                d'encrassement.
+            <div class="container">
 
-            </div>
+                <div class="section-title text-center reveal">
 
-        </div>
+                    <h2 class="mt-4" id="tarifs-auto-title">
 
-    </section>
+                        Tarifs du nettoyage intérieur automobile à domicile
 
-    <!-- Tarifs auto -->
+                    </h2>
 
-    <section class="pricing-section py-5" aria-labelledby="tarifs-auto-title">
+                    <p class="text-muted mt-3">
 
-        <div class="container">
+                        Intervention à domicile à Garges-lès-Gonesse, Sarcelles, Gonesse, Arnouville et dans tout le
+                        Val-d'Oise.
 
-            <div class="section-title text-center reveal">
+                    </p>
 
-                <h2 class="mt-4" id="tarifs-auto-title">
+                </div>
 
-                    Tarifs du nettoyage intérieur automobile à domicile
+                <div class="row g-4 justify-content-center">
 
-                </h2>
+                    <div class="col-lg-5">
 
-                <p class="text-muted mt-3">
+                        <div class="pricing-card reveal">
 
-                    Intervention à domicile à Garges-lès-Gonesse, Sarcelles, Gonesse, Arnouville et dans tout le
-                    Val-d'Oise.
+                            <h3>Formule Standard</h3>
 
-                </p>
+                            <div class="price">39€</div>
 
-            </div>
+                            <p class="text-muted mb-4">
 
-            <div class="row g-4 justify-content-center">
+                                À partir de
 
-                <div class="col-lg-5">
+                            </p>
 
-                    <div class="pricing-card reveal">
+                            <ul>
 
-                        <h3>Formule Standard</h3>
+                                <li><i class="bi bi-check-circle-fill"></i> Nettoyage intérieur</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Aspiration complète</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Nettoyage des tapis</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Plastiques</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Vitres</li>
 
-                        <div class="price">39€</div>
+                            </ul>
 
-                        <p class="text-muted mb-4">
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
 
-                            À partir de
+                                Réserver
 
-                        </p>
+                            </a>
 
-                        <ul>
+                        </div>
 
-                            <li><i class="bi bi-check-circle-fill"></i> Nettoyage intérieur</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Aspiration complète</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Nettoyage des tapis</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Plastiques</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Vitres</li>
+                    </div>
 
-                        </ul>
+                    <div class="col-lg-5">
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <div class="pricing-card featured reveal">
 
-                            Réserver
 
-                        </a>
+                            <h3>Formule Premium</h3>
+
+                            <div class="price">69€</div>
+
+                            <p class="text-muted mb-4">
+
+                                À partir de
+
+                            </p>
+
+                            <ul>
+
+                                <li><i class="bi bi-check-circle-fill"></i> Nettoyage intérieur</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Aspiration complète</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Nettoyage des tapis</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Plastiques</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Vitres</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Bas de porte</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Shampouinage</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Décrassage à la vapeur</li>
+
+                            </ul>
+
+                            <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+
+                                Réserver
+
+                            </a>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-                <div class="col-lg-5">
+                <div class="text-center mt-4">
+                    <a href="/services-automobile.html" class="btn btn-primary-custom">
+                        Savoir plus
+                    </a>
+                </div>
 
-                    <div class="pricing-card featured reveal">
+                <div class="alert alert-info text-center mt-5">
 
+                    <i class="bi bi-info-circle-fill me-2"></i>
 
-                        <h3>Formule Premium</h3>
-
-                        <div class="price">69€</div>
-
-                        <p class="text-muted mb-4">
-
-                            À partir de
-
-                        </p>
-
-                        <ul>
-
-                            <li><i class="bi bi-check-circle-fill"></i> Nettoyage intérieur</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Aspiration complète</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Nettoyage des tapis</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Plastiques</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Vitres</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Bas de porte</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Shampouinage</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Décrassage à la vapeur</li>
-
-                        </ul>
-
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
-
-                            Réserver
-
-                        </a>
-
-                    </div>
+                    Les tarifs peuvent varier selon la taille du véhicule et son niveau d'encrassement.
 
                 </div>
 
             </div>
 
-            <div class="text-center mt-4">
-                <a href="/services-automobile.html" class="btn btn-primary-custom">
-                    Savoir plus
-                </a>
-            </div>
+        </section>
 
-            <div class="alert alert-info text-center mt-5">
-
-                <i class="bi bi-info-circle-fill me-2"></i>
-
-                Les tarifs peuvent varier selon la taille du véhicule et son niveau d'encrassement.
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- =========================
+        <!-- =========================
             POURQUOI NOUS CHOISIR
             ========================= -->
 
-    <section class="py-5">
+        <section class="py-5">
 
-        <div class="container">
+            <div class="container">
 
-            <div class="section-title text-center reveal">
+                <div class="section-title text-center reveal">
 
-                <span class="hero-badge text-dark mb-3">
+                    <span class="hero-badge text-dark mb-3">
 
-                    <i class="bi bi-award"></i>
+                        <i class="bi bi-award"></i>
 
-                    Pourquoi HYDA SERVICES ?
+                        Pourquoi HYDA SERVICES ?
 
-                </span>
+                    </span>
 
-                <h2 class="mt-4">
-                    Une prestation professionnelle à domicile
-                </h2>
+                    <h2 class="mt-4">
+                        Une prestation professionnelle à domicile
+                    </h2>
 
-                <p class="text-muted mt-3">
-                    Nous utilisons des équipements professionnels afin de redonner une seconde vie
-                    à vos textiles tout en respectant les matières.
-                </p>
+                    <p class="text-muted mt-3">
+                        Nous utilisons des équipements professionnels afin de redonner une seconde vie
+                        à vos textiles tout en respectant les matières.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="service-card reveal text-center">
+
+                            <i class="bi bi-lightning-charge service-icon"></i>
+
+                            <h4>Intervention rapide</h4>
+
+                            <p>
+                                Rendez-vous rapide dans tout le Val-d'Oise.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="service-card reveal text-center">
+
+                            <i class="bi bi-droplet-half service-icon"></i>
+
+                            <h4>Produits adaptés</h4>
+
+                            <p>
+                                Respect des tissus et nettoyage en profondeur.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="service-card reveal text-center">
+
+                            <i class="bi bi-patch-check service-icon"></i>
+
+                            <h4>Résultat garanti</h4>
+
+                            <p>
+                                Des centaines de textiles nettoyés avec succès.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="service-card reveal text-center">
+
+                            <i class="bi bi-emoji-smile service-icon"></i>
+
+                            <h4>Clients satisfaits</h4>
+
+                            <p>
+                                Une note Google de 4,8/5 grâce à nos prestations.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
-            <div class="row g-4">
+        </section>
 
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="service-card reveal text-center">
-
-                        <i class="bi bi-lightning-charge service-icon"></i>
-
-                        <h4>Intervention rapide</h4>
-
-                        <p>
-                            Rendez-vous rapide dans tout le Val-d'Oise.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="service-card reveal text-center">
-
-                        <i class="bi bi-droplet-half service-icon"></i>
-
-                        <h4>Produits adaptés</h4>
-
-                        <p>
-                            Respect des tissus et nettoyage en profondeur.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="service-card reveal text-center">
-
-                        <i class="bi bi-patch-check service-icon"></i>
-
-                        <h4>Résultat garanti</h4>
-
-                        <p>
-                            Des centaines de textiles nettoyés avec succès.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="service-card reveal text-center">
-
-                        <i class="bi bi-emoji-smile service-icon"></i>
-
-                        <h4>Clients satisfaits</h4>
-
-                        <p>
-                            Une note Google de 4,8/5 grâce à nos prestations.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- =========================
+        <!-- =========================
             NOS SERVICES
         ========================= -->
 
-    <section class="bg-light py-5">
+        <section class="bg-light py-5">
 
-        <div class="container">
+            <div class="container">
 
-            <div class="section-title text-center reveal">
+                <div class="section-title text-center reveal">
 
-                <h2>
-                    Nos prestations de nettoyage à domicile
-                </h2>
+                    <h2>
+                        Nos prestations de nettoyage à domicile
+                    </h2>
 
-                <p class="text-muted">
+                    <p class="text-muted">
 
-                    Nous intervenons directement chez vous.
+                        Nous intervenons directement chez vous.
 
-                </p>
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4">
+
+                        <div class="service-card reveal">
+
+                            <i class="bi bi-house-door service-icon"></i>
+
+                            <h4>Nettoyage canapé</h4>
+
+                            <p>
+
+                                Canapés tissu, velours, microfibre et fauteuils.
+
+                            </p>
+
+                            <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
+
+                                Découvrir
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="service-card reveal">
+
+                            <i class="bi bi-moon-stars service-icon"></i>
+
+                            <h4>Nettoyage matelas</h4>
+
+                            <p>
+
+                                Désinfection, élimination des taches et des acariens.
+
+                            </p>
+
+                            <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
+
+                                Découvrir
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="service-card reveal">
+
+                            <i class="bi bi-car-front service-icon"></i>
+
+                            <h4>Nettoyage automobile</h4>
+
+                            <p>
+
+                                Intérieur complet : sièges, tapis, plastiques et coffre.
+
+                            </p>
+
+                            <a href="/services-automobile.html" class="btn btn-primary-custom mt-3">
+
+                                Découvrir
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
-            <div class="row g-4">
+        </section>
 
-                <div class="col-lg-4">
-
-                    <div class="service-card reveal">
-
-                        <i class="bi bi-house-door service-icon"></i>
-
-                        <h4>Nettoyage canapé</h4>
-
-                        <p>
-
-                            Canapés tissu, velours, microfibre et fauteuils.
-
-                        </p>
-
-                        <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
-
-                            Découvrir
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-4">
-
-                    <div class="service-card reveal">
-
-                        <i class="bi bi-moon-stars service-icon"></i>
-
-                        <h4>Nettoyage matelas</h4>
-
-                        <p>
-
-                            Désinfection, élimination des taches et des acariens.
-
-                        </p>
-
-                        <a href="/services-maison.html" class="btn btn-primary-custom mt-3">
-
-                            Découvrir
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-4">
-
-                    <div class="service-card reveal">
-
-                        <i class="bi bi-car-front service-icon"></i>
-
-                        <h4>Nettoyage automobile</h4>
-
-                        <p>
-
-                            Intérieur complet : sièges, tapis, plastiques et coffre.
-
-                        </p>
-
-                        <a href="/services-automobile.html" class="btn btn-primary-custom mt-3">
-
-                            Découvrir
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- =========================
+        <!-- =========================
             AVIS GOOGLE
         ========================= -->
 
-    <section class="py-5">
+        <section class="py-5">
 
-        <div class="container">
+            <div class="container">
 
-            <div class="section-title text-center reveal">
+                <div class="section-title text-center">
 
-                <span class="hero-badge text-dark">
+                    <span class="hero-badge text-dark">
+                        ⭐ Avis Google
+                    </span>
 
-                    ⭐ Avis Google
+                    <h2 class="mt-4">
+                        Ils nous font confiance
+                    </h2>
 
-                </span>
-
-                <h2 class="mt-4">
-
-                    Ils nous font confiance
-
-                </h2>
-
-                <p class="lead">
-
-                    ⭐⭐⭐⭐⭐ 4.8 / 5 • 16 avis Google
-
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-lg-4">
-
-                    <div class="testimonial-card reveal">
-
-                        <div class="mb-3 text-warning fs-4">
-
-                            ★★★★★
-
-                        </div>
-
-                        <h5>Joseph Marzian</h5>
-
-                        <p>
-
-                            Nettoyage intérieur et extérieur au top.
-                            Travail très propre, très professionnel.
-
-                        </p>
-
-                    </div>
+                    <p class="lead">
+                        ⭐⭐⭐⭐⭐ 4,9 / 5 • 28 avis Google
+                    </p>
 
                 </div>
 
-                <div class="col-lg-4">
 
-                    <div class="testimonial-card reveal">
+                <!-- =========================
+                     CARROUSEL AVIS GOOGLE
+                ========================= -->
 
-                        <div class="mb-3 text-warning fs-4">
+                <div class="hyda-google-slider" aria-label="Avis Google de HYDA SERVICES">
+                    <div class="hyda-google-track">
 
-                            ★★★★★
+                        <div class="hyda-google-group">
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Basith Marecar</h5>
+                                <p>Très bon nettoyage de matelas, je vous recommande cette entreprise de nettoyage de textile à Garges-Lès-Gonesse, il propose aussi le nettoyage à la vapeur.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
 
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Mariala Janany</h5>
+                                <p>Nettoyage minutieux du véhicule, intérieur comme extérieur. Personnel très professionnel. Je recommande !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Joseph Marzian</h5>
+                                <p>Nettoyage intérieur et extérieur au top, travail très propre, très professionnel. Totalement satisfait.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>ihsan kayali</h5>
+                                <p>Très satisfait du nettoyage intérieur, travail propre et soigné, voiture impeccable en récupérant les clés. Je recommande.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>nassira haja</h5>
+                                <p>Prestation exceptionnelle chez Hyda Service. Le nettoyage intérieur de ma voiture a été réalisé avec un soin remarquable et une attention aux moindres détails.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Salima El Moussaoui</h5>
+                                <p>Le service est irréprochable. La voiture est nickel comme neuve de l’intérieur comme de l’extérieur. Très satisfaite du résultat, je recommande vivement !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Saloua Farhat</h5>
+                                <p>Parfait mon canapé de plus de 15 ans paraît tout neuf merci beaucoup pour votre travail excellentissime.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Mourad Rjoul</h5>
+                                <p>Entreprise très sérieuse. Travail professionnel.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>yassine benrebban</h5>
+                                <p>Très belle expérience, tu bon travailler, un bon professionnalisme de sa part.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>ODIN SONNICHISEN</h5>
+                                <p>Top équipe réactive et sérieuse ! Je conseille pour un nettoyage de fin de chantier !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>sharafath marecar</h5>
+                                <p>Super travail ! L’intérieur de mon véhicule est vraiment très propre : tapis, ...</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
                         </div>
 
-                        <h5>Salima El Moussaoui</h5>
+                        <!-- Copie identique pour une boucle parfaitement continue -->
+                        <div class="hyda-google-group" aria-hidden="true">
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Basith Marecar</h5>
+                                <p>Très bon nettoyage de matelas, je vous recommande cette entreprise de nettoyage de textile à Garges-Lès-Gonesse, il propose aussi le nettoyage à la vapeur.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
 
-                        <p>
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Mariala Janany</h5>
+                                <p>Nettoyage minutieux du véhicule, intérieur comme extérieur. Personnel très professionnel. Je recommande !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
 
-                            La voiture est ressortie comme neuve.
-                            Je recommande fortement.
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Joseph Marzian</h5>
+                                <p>Nettoyage intérieur et extérieur au top, travail très propre, très professionnel. Totalement satisfait.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
 
-                        </p>
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>ihsan kayali</h5>
+                                <p>Très satisfait du nettoyage intérieur, travail propre et soigné, voiture impeccable en récupérant les clés. Je recommande.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>nassira haja</h5>
+                                <p>Prestation exceptionnelle chez Hyda Service. Le nettoyage intérieur de ma voiture a été réalisé avec un soin remarquable et une attention aux moindres détails.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Salima El Moussaoui</h5>
+                                <p>Le service est irréprochable. La voiture est nickel comme neuve de l’intérieur comme de l’extérieur. Très satisfaite du résultat, je recommande vivement !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Saloua Farhat</h5>
+                                <p>Parfait mon canapé de plus de 15 ans paraît tout neuf merci beaucoup pour votre travail excellentissime.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>Mourad Rjoul</h5>
+                                <p>Entreprise très sérieuse. Travail professionnel.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>yassine benrebban</h5>
+                                <p>Très belle expérience, tu bon travailler, un bon professionnalisme de sa part.</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>ODIN SONNICHISEN</h5>
+                                <p>Top équipe réactive et sérieuse ! Je conseille pour un nettoyage de fin de chantier !</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+
+                        <article class="hyda-google-card">
+                            <div class="testimonial-card">
+                                <div class="mb-3 text-warning fs-4" aria-label="5 étoiles">
+                                    ★★★★★
+                                </div>
+                                <h5>sharafath marecar</h5>
+                                <p>Super travail ! L’intérieur de mon véhicule est vraiment très propre : tapis, ...</p>
+                                <small>
+                                    <i class="bi bi-google"></i> Avis Google
+                                </small>
+                            </div>
+                        </article>
+                        </div>
 
                     </div>
+                </div>
+
+                <style>
+                    .hyda-google-slider {
+                        width: 100%;
+                        overflow: hidden;
+                        margin-top: 40px;
+                        padding: 10px 0 20px;
+                        position: relative;
+                    }
+
+                    .hyda-google-track {
+                        display: flex;
+                        width: max-content;
+                        flex-wrap: nowrap;
+                        animation: hydaGoogleInfiniteScroll 55s linear infinite;
+                        will-change: transform;
+                    }
+
+                    .hyda-google-group {
+                        display: flex;
+                        flex-wrap: nowrap;
+                        flex-shrink: 0;
+                        gap: 25px;
+                        padding-right: 25px;
+                    }
+
+                    .hyda-google-card {
+                        flex: 0 0 360px;
+                        width: 360px;
+                    }
+
+                    .hyda-google-card .testimonial-card {
+                        height: 100%;
+                        min-height: 330px;
+                        display: flex;
+                        flex-direction: column;
+                    }
+
+                    .hyda-google-card .testimonial-card p {
+                        flex: 1;
+                    }
+
+                    .hyda-google-card small {
+                        display: block;
+                        margin-top: 20px;
+                        opacity: .7;
+                    }
+
+                    .hyda-google-track:hover {
+                        animation-play-state: paused;
+                    }
+
+                    @keyframes hydaGoogleInfiniteScroll {
+                        from {
+                            transform: translate3d(0, 0, 0);
+                        }
+                        to {
+                            transform: translate3d(-50%, 0, 0);
+                        }
+                    }
+
+                    @media (max-width: 768px) {
+                        .hyda-google-group {
+                            gap: 16px;
+                            padding-right: 16px;
+                        }
+
+                        .hyda-google-card {
+                            flex: 0 0 300px;
+                            width: 300px;
+                        }
+
+                        .hyda-google-card .testimonial-card {
+                            min-height: 300px;
+                        }
+
+                        .hyda-google-track {
+                            animation-duration: 45s;
+                        }
+                    }
+
+                    @media (prefers-reduced-motion: reduce) {
+                        .hyda-google-track {
+                            animation: none;
+                            transform: none;
+                        }
+                    }
+                </style>
+
+                <!-- =========================
+             BOUTONS
+        ========================= -->
+
+                <div class="text-center mt-5">
+
+                    <a href="https://www.google.com/search?client=opera-gx&hs=jaH&sca_esv=f39b2fa0409e051b&sxsrf=APpeQnvoFvnD5KCCynGz7bEeBySBNaFGQg:1783377114814&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_3wr_xSUO_2jB4Ie2BxjIBx_gg_od9Rd9sfggel8RhctKyQtEOjAnZ59vqDGE_jGrEsYLoeKd8i4NjmMBX_g197xKLKT&q=Hyda+services+Avis&sa=X&ved=2ahUKEwiC_7a7jb-VAxVdaqQEHW1QGz0Q0bkNegQIRBAH&biw=2003&bih=998&dpr=1.25"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary-custom me-3">
+
+                        Laisser un avis
+
+                    </a>
+
+                    <a href="https://www.google.com/search?q=HYDA+SERVICES+Garges+lès+Gonesse" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-outline-primary">
+
+                        Voir tous les avis
+
+                    </a>
 
                 </div>
 
-                <div class="col-lg-4">
-
-                    <div class="testimonial-card reveal">
-
-                        <div class="mb-3 text-warning fs-4">
-
-                            ★★★★★
-
-                        </div>
-
-                        <h5>Maria Jaiany</h5>
-
-                        <p>
-
-                            Personnel très professionnel,
-                            nettoyage impeccable.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
             </div>
 
-            <div class="text-center mt-5">
-
-                <a href="https://www.google.com/search?client=opera-gx&hs=jaH&sca_esv=f39b2fa0409e051b&sxsrf=APpeQnvoFvnD5KCCynGz7bEeBySBNaFGQg:1783377114814&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_3wr_xSUO_2jB4Ie2BxjIBx_gg_od9Rd9sfggel8RhctKyQtEOjAnZ59vqDGE_jGrEsYLoeKd8i4NjmMBX_g197xKLKT&q=Hyda+services+Avis&sa=X&ved=2ahUKEwiC_7a7jb-VAxVdaqQEHW1QGz0Q0bkNegQIRBAH&biw=2003&bih=998&dpr=1.25"
-                    target="_blank" rel="noopener noreferrer" class="btn btn-primary-custom me-3">
-
-                    Laisser un avis
-
-                </a>
-
-                <a href="https://www.google.com/search?q=HYDA+SERVICES+Garges+lès+Gonesse" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-outline-primary">
-
-                    Voir tous les avis
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CTA -->
-
-    <section class="cta-section">
-
-        <div class="container text-center">
-
-            <h2 class="mb-4">
-                Besoin d'un nettoyage professionnel ?
-            </h2>
-
-            <p class="mb-4">
-                Obtenez un devis gratuit et personnalisé en quelques minutes.
-            </p>
-
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-
-                <a href="/contact.html" class="btn btn-light btn-lg rounded-pill px-4">
-
-                    Demander un devis
-
-                </a>
-
-                <a href="tel:+33672519938" class="btn btn-outline-light btn-lg rounded-pill px-4">
-
-                    <i class="bi bi-telephone me-2"></i>
-
-                    06 72 51 99 38
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
+        </section>
 
     </main>
 
@@ -1156,7 +1436,8 @@
                     <h4>HYDA SERVICES</h4>
 
                     <p>
-                        Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à domicile dans le Val-d'Oise.
+                        Nettoyage professionnel de canapés, matelas, tapis, fauteuils et intérieurs automobiles à
+                        domicile dans le Val-d'Oise.
                     </p>
 
                 </div>
