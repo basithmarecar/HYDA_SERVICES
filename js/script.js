@@ -136,6 +136,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     backToTop.innerHTML = '<i class="bi bi-arrow-up"></i>';
     backToTop.className = "back-to-top";
+    backToTop.type = "button";
+    backToTop.setAttribute("aria-label", "Revenir en haut de la page");
 
     document.body.appendChild(backToTop);
 
@@ -206,7 +208,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         "fin-chantier": 0,
 
-        "auto-standard": 29,
+        "auto-standard": 39,
 
         "auto-premium": 69
 
@@ -227,9 +229,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         "chaises-4-6": "Lot de 4 à 6 chaises",
 
-        "matelas-1p": "Matelas 1 place",
+        "matelas-bebe": "Matelas bébé",
 
-        "matelas-2p": "Matelas 2 places",
+        "matelas-1-place": "Matelas 1 place",
+
+        "matelas-2-places": "Matelas 2 places",
 
         "coussins": "Coussins",
 
@@ -388,7 +392,11 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
 
-        totalPrice.textContent = `${total}€`;
+        // Prestations sans tarif fixe : pas de total trompeur à 0€
+        const surDevis = service && !tarifs[service];
+
+
+        totalPrice.textContent = surDevis ? "Sur devis" : `${total}€`;
 
 
         if (selectedService && service) {
@@ -400,7 +408,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 <strong>Service sélectionné :</strong>
 
-                ${nomsServices[service]} (${tarifs[service]}€)
+                ${nomsServices[service]} (${surDevis ? "sur devis" : `${tarifs[service]}€`})
 
             `;
 
@@ -589,49 +597,10 @@ ${message || "Aucune précision supplémentaire."}`;
         if (!container) return;
 
 
-        const overlayWrapper =
-            container.querySelector(
-                ".overlay-wrapper"
-            );
-
-
-        const sliderLine =
-            container.querySelector(
-                ".slider-line"
-            );
-
-
-        const sliderButton =
-            container.querySelector(
-                ".slider-button"
-            );
-
-
-        if (
-            !overlayWrapper ||
-            !sliderLine ||
-            !sliderButton
-        ) {
-            return;
-        }
-
-
+        // La position du curseur est lue par css/style.css
         const updateSlider = () => {
 
-            const value =
-                `${slider.value}%`;
-
-
-            overlayWrapper.style.width =
-                value;
-
-
-            sliderLine.style.left =
-                value;
-
-
-            sliderButton.style.left =
-                value;
+            container.style.setProperty("--pos", `${slider.value}%`);
 
         };
 
@@ -647,104 +616,23 @@ ${message || "Aucune précision supplémentaire."}`;
     });
 
 
+
     // =========================
-    // Effet 3D au mouvement de la souris
+    // Avis : flèches de défilement
     // =========================
 
-    const supports3D =
-        window.matchMedia(
-            "(min-width: 992px) and (hover: hover)"
-        ).matches;
+    const reviews = document.querySelector(".hyda-google-slider");
 
+    document.querySelectorAll("[data-reviews]").forEach((button) => {
 
-    if (supports3D) {
+        button.addEventListener("click", () => {
 
-        const tiltElements =
-            document.querySelectorAll(
-                ".service-card, .pricing-card, .stat-card, .testimonial-card, .portfolio-card, .hero-card"
-            );
-
-
-        tiltElements.forEach((card) => {
-
-            let frame = null;
-
-
-            card.addEventListener(
-                "mousemove",
-                (event) => {
-
-                    if (frame) {
-
-                        cancelAnimationFrame(frame);
-
-                    }
-
-
-                    frame =
-                        requestAnimationFrame(() => {
-
-                            const rect =
-                                card.getBoundingClientRect();
-
-
-                            const x =
-                                event.clientX -
-                                rect.left;
-
-
-                            const y =
-                                event.clientY -
-                                rect.top;
-
-
-                            const centerX =
-                                rect.width / 2;
-
-
-                            const centerY =
-                                rect.height / 2;
-
-
-                            const rotateY =
-                                ((x - centerX) /
-                                    centerX) *
-                                5;
-
-
-                            const rotateX =
-                                ((centerY - y) /
-                                    centerY) *
-                                5;
-
-
-                            card.style.transform =
-                                `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
-
-                        });
-
-                }
-            );
-
-
-            card.addEventListener(
-                "mouseleave",
-                () => {
-
-                    if (frame) {
-
-                        cancelAnimationFrame(frame);
-
-                    }
-
-
-                    card.style.transform = "";
-
-                }
-            );
+            reviews?.scrollBy({
+                left: Number(button.dataset.reviews) * reviews.clientWidth * 0.8
+            });
 
         });
 
-    }
+    });
 
 });

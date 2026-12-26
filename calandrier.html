@@ -49,6 +49,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -122,86 +124,6 @@
     </script>
 
 
-    <!-- Effets 3D premium -->
-    <style>
-        .booking-card,
-        .glass-card {
-            transform-style: preserve-3d;
-        }
-
-        .glass-card {
-            will-change: transform;
-            transition:
-                transform .25s cubic-bezier(.2,.7,.2,1),
-                box-shadow .35s ease,
-                border-color .35s ease;
-        }
-
-        .glass-card > * {
-            transform: translateZ(12px);
-        }
-
-        .calendly-inline-widget {
-            transform: translateZ(18px);
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: 0 20px 45px rgba(15,23,42,.12);
-        }
-
-        .icon-box {
-            transform-style: preserve-3d;
-            transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease;
-        }
-
-        .glass-card:hover .icon-box {
-            transform: translateZ(28px) rotateY(-5deg) rotateX(4deg);
-        }
-
-        .hero-badge {
-            transform: translateZ(20px);
-        }
-
-        .btn-primary-custom,
-        .btn-light,
-        .btn-outline-light {
-            transform-style: preserve-3d;
-            transition:
-                transform .25s cubic-bezier(.2,.7,.2,1),
-                box-shadow .25s ease;
-        }
-
-        .btn-primary-custom:hover,
-        .btn-light:hover,
-        .btn-outline-light:hover {
-            transform: translateY(-3px) translateZ(8px);
-        }
-
-        @media (max-width: 991.98px) {
-            .glass-card,
-            .calendly-inline-widget,
-            .icon-box,
-            .hero-badge {
-                transform: none !important;
-            }
-
-            .glass-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .glass-card,
-            .calendly-inline-widget,
-            .icon-box,
-            .hero-badge,
-            .btn-primary-custom,
-            .btn-light,
-            .btn-outline-light {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -214,7 +136,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -304,47 +227,82 @@
 
     <main>
 
-    <header class="hero-small">
-        <div class="container text-center">
+    <section class="booking" aria-labelledby="booking-title">
 
-            <span class="hero-badge">
-                <i class="bi bi-calendar-check"></i>
-                Réservation en ligne
-            </span>
+        <div class="container booking-grid">
 
-            <h1 class="display-4 fw-bold mt-4">
-                Prenez rendez-vous en ligne
-            </h1>
+            <div class="booking-intro">
 
-            <p class="lead mt-3">
-                Choisissez le créneau qui vous convient.
-                Confirmation immédiate par e-mail.
-            </p>
+                <h1 id="booking-title">Prenez <span class="text-nowrap">rendez-vous</span> en ligne</h1>
 
-        </div>
-    </header>
+                <p class="lead">
+                    Choisissez le créneau qui vous convient.
+                    Confirmation immédiate par e-mail.
+                </p>
 
-    <!-- ========================= -->
-    <!-- Calendrier -->
-    <!-- ========================= -->
+            </div>
 
-    <section class="py-5">
+            <div class="booking-calendar">
 
-        <div class="container">
+                <!-- Début de widget en ligne Calendly -->
 
-            <div class="glass-card p-4 shadow-lg">
-                <div>
+                <div class="calendly-inline-widget"
+                    data-url="https://calendly.com/hydaservices/nouvelle-reunion?hide_event_type_details=1&amp;primary_color=0b69c7&amp;text_color=14243b"
+                    data-resize="true" role="region" aria-label="Calendrier de réservation HYDA SERVICES"></div>
 
+                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"
+                    async></script>
 
-                    <!-- Début de widget en ligne Calendly -->
-                    <div class="calendly-inline-widget" data-url="https://calendly.com/hydaservices/nouvelle-reunion"
-                        style="min-width:320px;height:700px;" role="region" aria-label="Calendrier de réservation HYDA SERVICES"></div>
-                    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"
-                        async></script>
-                    <!-- Fin de widget en ligne Calendly -->
+                <!-- Fin de widget en ligne Calendly -->
 
+            </div>
 
-                </div>
+            <div class="booking-info">
+
+                <ul class="booking-facts">
+
+                    <li>
+                        <i class="bi bi-clock" aria-hidden="true"></i>
+                        <span><strong>Comptez 2 h</strong> par rendez-vous</span>
+                    </li>
+
+                    <li>
+                        <i class="bi bi-house-door" aria-hidden="true"></i>
+                        <span><strong>À votre domicile</strong>, à l'adresse que vous indiquez</span>
+                    </li>
+
+                    <li>
+                        <i class="bi bi-plug" aria-hidden="true"></i>
+                        <span><strong>Pour un véhicule</strong>, prévoyez une prise électrique à moins de 25 mètres</span>
+                    </li>
+
+                </ul>
+
+                <h2>Horaires d'intervention</h2>
+
+                <dl class="booking-hours">
+
+                    <div>
+                        <dt>Lundi au jeudi, samedi</dt>
+                        <dd>9h-11h, 13h-15h, 17h-19h</dd>
+                    </div>
+
+                    <div>
+                        <dt>Vendredi</dt>
+                        <dd>9h-11h, 17h-19h</dd>
+                    </div>
+
+                    <div>
+                        <dt>Dimanche</dt>
+                        <dd>9h-11h</dd>
+                    </div>
+
+                </dl>
+
+                <p class="booking-phone">
+                    Une question ? Nous répondons 7j/7, de 7h à 22h au
+                    <a href="tel:+33672519938">06 72 51 99 38</a>
+                </p>
 
             </div>
 
@@ -356,15 +314,11 @@
     <!-- Comment ça fonctionne -->
     <!-- ========================= -->
 
-    <section class="py-5 bg-light">
+    <section class="py-5">
 
         <div class="container">
 
             <div class="text-center mb-5">
-
-                <span class="section-badge">
-                    Simple & Rapide
-                </span>
 
                 <h2 class="fw-bold mt-3">
                     Comment prendre rendez-vous ?
@@ -380,19 +334,13 @@
 
                 <div class="col-lg-4">
 
-                    <div class="glass-card text-center p-4 h-100">
+                    <div class="service-card text-center">
 
-                        <div class="icon-box mx-auto mb-3">
+                        <i class="bi bi-calendar2-week service-icon" aria-hidden="true"></i>
 
-                            <i class="bi bi-calendar2-week"></i>
+                        <h3>1. Choisissez une date</h3>
 
-                        </div>
-
-                        <h4>
-                            1. Choisissez une date
-                        </h4>
-
-                        <p class="text-muted mb-0">
+                        <p>
                             Sélectionnez le jour qui vous convient parmi les créneaux disponibles.
                         </p>
 
@@ -402,19 +350,13 @@
 
                 <div class="col-lg-4">
 
-                    <div class="glass-card text-center p-4 h-100">
+                    <div class="service-card text-center">
 
-                        <div class="icon-box mx-auto mb-3">
+                        <i class="bi bi-clock-history service-icon" aria-hidden="true"></i>
 
-                            <i class="bi bi-clock-history"></i>
+                        <h3>2. Choisissez un horaire</h3>
 
-                        </div>
-
-                        <h4>
-                            2. Choisissez un horaire
-                        </h4>
-
-                        <p class="text-muted mb-0">
+                        <p>
                             Matin, après-midi ou fin de journée selon nos disponibilités.
                         </p>
 
@@ -424,19 +366,13 @@
 
                 <div class="col-lg-4">
 
-                    <div class="glass-card text-center p-4 h-100">
+                    <div class="service-card text-center">
 
-                        <div class="icon-box mx-auto mb-3">
+                        <i class="bi bi-house-check service-icon" aria-hidden="true"></i>
 
-                            <i class="bi bi-house-check"></i>
+                        <h3>3. Nous intervenons</h3>
 
-                        </div>
-
-                        <h4>
-                            3. Nous intervenons
-                        </h4>
-
-                        <p class="text-muted mb-0">
+                        <p>
                             Notre équipe se déplace directement à votre domicile au créneau réservé.
                         </p>
 
@@ -449,64 +385,6 @@
         </div>
 
     </section>
-
-    <!-- ========================= -->
-    <!-- Infos -->
-    <!-- ========================= -->
-
-    <section class="py-5">
-
-        <div class="container">
-
-            <div class="glass-card p-5">
-
-                <div class="row align-items-center">
-
-                    <div class="col-lg-8 text-dark">
-
-                        <h2 class="fw-bold mb-4">
-                            Horaires d'intervention
-                        </h2>
-
-                        <ul class="list-unstyled fs-5">
-
-                            <li class="mb-2">
-                                <i class="bi bi-check-circle-fill text-primary me-2"></i>
-                                Lundi, Mardi, Mercredi, Jeudi & Samedi
-                                <strong>9h-11h • 13h-15h • 17h-19h</strong>
-                            </li>
-
-                            <li class="mb-2">
-                                <i class="bi bi-check-circle-fill text-primary me-2"></i>
-                                Vendredi
-                                <strong>9h-11h • 17h-19h</strong>
-                            </li>
-
-                            <li>
-                                <i class="bi bi-check-circle-fill text-primary me-2"></i>
-                                Dimanche
-                                <strong>9h-11h</strong>
-                            </li>
-
-                        </ul>
-                        <p class="fs-5 bi mb-2 me-2"> Nous sommes joignables par téléphone  <strong>7j/7, de 7h à 22h.</strong></p>
-                    </div>
-
-                    <div class="col-lg-4 text-center">
-
-                        <i class="bi bi-calendar-check display-1 text-primary"></i>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
 
     </main>
 
@@ -568,9 +446,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
                         <i class="bi bi-geo-alt"></i>
@@ -585,9 +463,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
 
                     </div>

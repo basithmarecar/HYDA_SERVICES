@@ -31,6 +31,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -61,106 +63,6 @@
     </script>
 
 
-    <!-- Effets 3D premium -->
-    <style>
-        .portfolio-card {
-            transform-style: preserve-3d;
-            will-change: transform;
-            position: relative;
-            overflow: hidden;
-            transition:
-                transform .18s ease-out,
-                box-shadow .35s ease,
-                border-color .35s ease;
-        }
-
-        .portfolio-card > * {
-            transform: translateZ(16px);
-        }
-
-        .before-after-container {
-            transform-style: preserve-3d;
-            overflow: hidden;
-        }
-
-        .before-after-container img {
-            transition: transform .5s cubic-bezier(.2,.7,.2,1),
-                        filter .5s ease;
-        }
-
-        .portfolio-card:hover .base-image,
-        .portfolio-card:hover .overlay-image {
-            transform: scale(1.025);
-        }
-
-        .portfolio-card:hover {
-            box-shadow:
-                0 30px 65px rgba(15,23,42,.18),
-                0 0 40px rgba(10,132,255,.08);
-        }
-
-        .portfolio-card::after {
-            content: "";
-            position: absolute;
-            width: 220px;
-            height: 220px;
-            top: -110px;
-            left: -110px;
-            border-radius: 50%;
-            background: radial-gradient(
-                circle,
-                rgba(255,255,255,.30) 0%,
-                rgba(73,184,255,.10) 35%,
-                transparent 70%
-            );
-            opacity: 0;
-            pointer-events: none;
-            transform: translateZ(40px);
-            transition: opacity .35s ease;
-        }
-
-        .portfolio-card:hover::after {
-            opacity: 1;
-        }
-
-        .slider-button {
-            transform: translateX(-50%) translateZ(45px);
-            box-shadow:
-                0 8px 25px rgba(0,0,0,.24),
-                0 0 20px rgba(255,255,255,.18);
-            transition: box-shadow .25s ease, transform .25s ease;
-        }
-
-        .portfolio-card:hover .slider-button {
-            transform: translateX(-50%) translateZ(55px) scale(1.06);
-        }
-
-        .label-before,
-        .label-after {
-            transform: translateZ(30px);
-        }
-
-        @media (max-width: 991.98px) {
-            .portfolio-card,
-            .before-after-container,
-            .before-after-container img {
-                transform: none !important;
-            }
-
-            .portfolio-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .portfolio-card,
-            .before-after-container img,
-            .slider-button {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -173,7 +75,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -313,11 +216,11 @@
 
         <div class="container">
 
-            <div class="row g-5">
+            <div class="row g-4">
 
                 <!-- Automobile -->
 
-                <div class="col-lg-6">
+                <div class="col-md-6 col-lg-4">
 
                     <div class="portfolio-card reveal">
 
@@ -338,7 +241,7 @@
 
                             <div class="slider-button">
 
-                                <i class="bi bi-arrows-move"></i>
+                                <i class="bi bi-arrow-left-right"></i>
 
                             </div>
 
@@ -366,11 +269,11 @@
 
                 <!-- Canapé -->
 
-                <div class="col-lg-6">
+                <div class="col-md-6 col-lg-4">
 
                     <div class="portfolio-card reveal">
 
-                        <div class="before-after-container">
+                        <div class="before-after-container ba-canape">
 
                             <img src="images/avant-canape.webp" alt="Canapé en tissu avant nettoyage professionnel" class="base-image" loading="lazy" decoding="async">
 
@@ -387,7 +290,7 @@
 
                             <div class="slider-button">
 
-                                <i class="bi bi-arrows-move"></i>
+                                <i class="bi bi-arrow-left-right"></i>
 
                             </div>
 
@@ -415,7 +318,7 @@
 
                 <!-- Matelas -->
 
-                <div class="col-lg-6 offset-lg-3">
+                <div class="col-md-6 col-lg-4">
 
                     <div class="portfolio-card reveal">
 
@@ -436,7 +339,7 @@
 
                             <div class="slider-button">
 
-                                <i class="bi bi-arrows-move"></i>
+                                <i class="bi bi-arrow-left-right"></i>
 
                             </div>
 
@@ -557,9 +460,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
 
@@ -577,9 +480,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                     </div>
 

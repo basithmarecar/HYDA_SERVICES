@@ -27,6 +27,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -72,113 +74,6 @@
     </script>
 
 
-    <!-- Effets 3D premium -->
-    <style>
-        .pricing-card,
-        .service-card {
-            transform-style: preserve-3d;
-            will-change: transform;
-            position: relative;
-            overflow: hidden;
-            transition:
-                transform .18s ease-out,
-                box-shadow .35s ease,
-                border-color .35s ease;
-        }
-
-        .pricing-card > *,
-        .service-card > * {
-            transform: translateZ(18px);
-        }
-
-        .pricing-card .price {
-            transform: translateZ(30px);
-            text-shadow: 0 10px 24px rgba(10,132,255,.16);
-        }
-
-        .service-icon {
-            transform-style: preserve-3d;
-            transition:
-                transform .35s cubic-bezier(.2,.7,.2,1),
-                filter .35s ease;
-        }
-
-        .service-card:hover .service-icon {
-            transform: translateZ(34px) rotateY(-7deg) rotateX(4deg);
-            filter: drop-shadow(0 12px 18px rgba(10,132,255,.20));
-        }
-
-        .pricing-card:hover,
-        .service-card:hover {
-            box-shadow:
-                0 28px 60px rgba(15,23,42,.16),
-                0 0 35px rgba(10,132,255,.08);
-        }
-
-        .pricing-card::after,
-        .service-card::after {
-            content: "";
-            position: absolute;
-            width: 190px;
-            height: 190px;
-            top: -95px;
-            left: -95px;
-            border-radius: 50%;
-            background: radial-gradient(
-                circle,
-                rgba(255,255,255,.30) 0%,
-                rgba(73,184,255,.10) 35%,
-                transparent 70%
-            );
-            opacity: 0;
-            pointer-events: none;
-            transform: translateZ(45px);
-            transition: opacity .35s ease;
-        }
-
-        .pricing-card:hover::after,
-        .service-card:hover::after {
-            opacity: 1;
-        }
-
-        .btn-primary-custom,
-        .btn-outline-light,
-        .btn-light {
-            transform-style: preserve-3d;
-            transition:
-                transform .25s cubic-bezier(.2,.7,.2,1),
-                box-shadow .25s ease;
-        }
-
-        .btn-primary-custom:hover,
-        .btn-outline-light:hover,
-        .btn-light:hover {
-            transform: translateY(-3px) translateZ(8px);
-        }
-
-        @media (max-width: 991.98px) {
-            .pricing-card,
-            .service-card {
-                transform: none !important;
-            }
-
-            .pricing-card > *,
-            .service-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .pricing-card,
-            .service-card,
-            .btn-primary-custom,
-            .btn-outline-light,
-            .btn-light {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -191,7 +86,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -322,21 +218,15 @@
 
             </div>
 
-            <div class="row g-4 justify-content-center">
+            <div class="row g-4">
 
-                <div class="col-lg-5">
+                <div class="col-lg-6">
 
                     <div class="pricing-card reveal">
 
                         <h3>Formule Standard</h3>
 
-                        <div class="price">39€</div>
-
-                        <p class="text-muted mb-4">
-
-                            À partir de
-
-                        </p>
+                        <div class="price"><small>À partir de</small>39&nbsp;€</div>
 
                         <ul>
 
@@ -348,7 +238,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Réserver : Formule Standard">
 
                             Réserver
 
@@ -358,19 +248,13 @@
 
                 </div>
 
-                <div class="col-lg-5">
+                <div class="col-lg-6">
 
                     <div class="pricing-card featured reveal">
 
                         <h3>Formule Premium</h3>
 
-                        <div class="price">69€</div>
-
-                        <p class="text-muted mb-4">
-
-                            À partir de
-
-                        </p>
+                        <div class="price"><small>À partir de</small>69&nbsp;€</div>
 
                         <ul>
 
@@ -385,7 +269,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Réserver : Formule Premium">
 
                             Réserver
 
@@ -624,9 +508,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
 
@@ -644,9 +528,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                     </div>
 

@@ -52,6 +52,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -95,116 +97,6 @@
     </script>
 
 
-    <!-- Effets 3D premium -->
-    <style>
-        .about-main-image {
-            transform-style: preserve-3d;
-            will-change: transform;
-            transition:
-                transform .45s cubic-bezier(.2,.7,.2,1),
-                box-shadow .45s ease,
-                filter .45s ease;
-        }
-
-        .about-main-image:hover {
-            transform: perspective(1100px) rotateY(-3deg) rotateX(2deg) translateY(-6px) scale(1.01);
-            box-shadow: 0 28px 60px rgba(15, 23, 42, .22) !important;
-            filter: saturate(1.04);
-        }
-
-        .glass-card,
-        .stat-card,
-        .service-card {
-            transform-style: preserve-3d;
-            will-change: transform;
-            position: relative;
-            transition:
-                transform .22s ease-out,
-                box-shadow .35s ease,
-                border-color .35s ease;
-        }
-
-        .glass-card > *,
-        .stat-card > *,
-        .service-card > * {
-            transform: translateZ(16px);
-        }
-
-        .glass-card:hover,
-        .stat-card:hover,
-        .service-card:hover {
-            transform: perspective(900px) translateY(-7px) rotateX(2deg) rotateY(-2deg);
-            box-shadow:
-                0 24px 55px rgba(15, 23, 42, .16),
-                0 0 35px rgba(10, 132, 255, .08);
-        }
-
-        .glass-card::after,
-        .stat-card::after,
-        .service-card::after {
-            content: "";
-            position: absolute;
-            width: 170px;
-            height: 170px;
-            top: -85px;
-            left: -85px;
-            border-radius: 50%;
-            background: radial-gradient(
-                circle,
-                rgba(255,255,255,.30) 0%,
-                rgba(73,184,255,.10) 35%,
-                transparent 70%
-            );
-            opacity: 0;
-            pointer-events: none;
-            transform: translateZ(30px);
-            transition: opacity .35s ease;
-        }
-
-        .glass-card:hover::after,
-        .stat-card:hover::after,
-        .service-card:hover::after {
-            opacity: 1;
-        }
-
-        .glass-card i,
-        .stat-card i,
-        .service-card i {
-            transform-style: preserve-3d;
-            transition: transform .35s cubic-bezier(.2,.7,.2,1);
-        }
-
-        .glass-card:hover i,
-        .stat-card:hover i,
-        .service-card:hover i {
-            transform: translateZ(30px) rotateY(-7deg) rotateX(4deg);
-        }
-
-        @media (max-width: 991.98px) {
-            .about-main-image,
-            .glass-card,
-            .stat-card,
-            .service-card {
-                transform: none !important;
-            }
-
-            .glass-card > *,
-            .stat-card > *,
-            .service-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .about-main-image,
-            .glass-card,
-            .stat-card,
-            .service-card {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -217,7 +109,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -581,9 +474,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
                         <i class="bi bi-geo-alt"></i>
@@ -598,9 +491,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                     </div>
 

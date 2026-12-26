@@ -29,6 +29,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -71,109 +73,6 @@
     </script>
 
 
-    <style>
-        .contact-form,
-        .contact-item,
-        .price-box,
-        .map-container {
-            transform-style: preserve-3d;
-        }
-
-        .contact-form,
-        .glass-card {
-            will-change: transform;
-        }
-
-        .contact-form > *,
-        .glass-card > * {
-            transform: translateZ(12px);
-        }
-
-        .price-box {
-            box-shadow:
-                0 18px 40px rgba(15,23,42,.10),
-                inset 0 1px 0 rgba(255,255,255,.65);
-            transition: transform .3s ease, box-shadow .3s ease;
-        }
-
-        .price-box:hover {
-            transform: translateZ(18px);
-            box-shadow:
-                0 25px 50px rgba(15,23,42,.14),
-                0 0 28px rgba(10,132,255,.08);
-        }
-
-        .form-control,
-        .form-select {
-            transition: transform .2s ease, box-shadow .25s ease, border-color .25s ease;
-        }
-
-        .form-control:focus,
-        .form-select:focus {
-            transform: translateZ(5px);
-        }
-
-        .contact-item {
-            transition: transform .25s ease, box-shadow .25s ease;
-        }
-
-        .contact-item:hover {
-            transform: translateZ(14px) translateX(4px);
-        }
-
-        .map-container {
-            overflow: hidden;
-            border-radius: 18px;
-            box-shadow: 0 18px 38px rgba(15,23,42,.14);
-            transition: transform .3s ease, box-shadow .3s ease;
-        }
-
-        .map-container:hover {
-            transform: translateZ(12px) rotateX(1deg);
-            box-shadow: 0 26px 52px rgba(15,23,42,.18);
-        }
-
-        .btn-primary-custom,
-        .btn-light,
-        .btn-outline-light {
-            transform-style: preserve-3d;
-            transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s ease;
-        }
-
-        .btn-primary-custom:hover,
-        .btn-light:hover,
-        .btn-outline-light:hover {
-            transform: translateY(-3px) translateZ(8px);
-        }
-
-        @media (max-width: 991.98px) {
-            .contact-form,
-            .glass-card,
-            .contact-item,
-            .price-box,
-            .map-container {
-                transform: none !important;
-            }
-
-            .contact-form > *,
-            .glass-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .contact-form,
-            .glass-card,
-            .contact-item,
-            .price-box,
-            .map-container,
-            .form-control,
-            .form-select {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -186,7 +85,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -371,9 +271,7 @@
                                             <option value="matelas-1-place">Nettoyage matelas 1 place - 50€</option>
                                             <option value="matelas-2-places">Nettoyage matelas 2 places - 70€</option>
                                             <option value="coussins">Nettoyage coussins - 10€</option>
-                                            <option value="matelas-bebe">Matelas bébé - 40€</option>
-                                            <option value="matelas-1-place">Matelas 1 place - 50€</option>
-                                            <option value="matelas-2-places">Matelas 2 places - 70€</option>
+                                            <option value="matelas-bebe">Nettoyage matelas bébé - 40€</option>
                                             <option value="tapis">Nettoyage tapis - Sur devis</option>
                                             <option value="vitres">Nettoyage vitres - Sur devis</option>
                                             <option value="terrasse">Nettoyage terrasse - Sur devis</option>
@@ -382,7 +280,7 @@
 
                                         <optgroup label="Automobile">
 
-                                            <option value="auto-standard">Formule Standard - 29€</option>
+                                            <option value="auto-standard">Formule Standard - 39€</option>
                                             <option value="auto-premium">Formule Premium - 69€</option>
 
                                         </optgroup>
@@ -548,7 +446,7 @@
 
                         <div class="social-links mt-4">
 
-                            <a href="#"><i class="bi bi-tiktok"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                         </div>
                     </div>
@@ -621,9 +519,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
                         <i class="bi bi-geo-alt"></i>
@@ -638,9 +536,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                     </div>
 

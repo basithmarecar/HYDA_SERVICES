@@ -52,6 +52,8 @@
 
     <!-- CSS -->
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
+
     <link rel="stylesheet" href="/css/style.css">
 
     <!-- Favicon -->
@@ -114,134 +116,6 @@
     </script>
 
 
-    <!-- Effets 3D premium -->
-    <style>
-        .pricing-card,
-        .service-card,
-        .stat-card {
-            transform-style: preserve-3d;
-            will-change: transform;
-            position: relative;
-            overflow: hidden;
-            transition:
-                transform .18s ease-out,
-                box-shadow .35s ease,
-                border-color .35s ease;
-        }
-
-        .pricing-card > *,
-        .service-card > *,
-        .stat-card > * {
-            transform: translateZ(18px);
-        }
-
-        .pricing-card .price,
-        .price-highlight {
-            transform: translateZ(30px);
-            text-shadow: 0 10px 24px rgba(10,132,255,.16);
-        }
-
-        .pricing-card:hover,
-        .service-card:hover,
-        .stat-card:hover {
-            box-shadow:
-                0 28px 60px rgba(15,23,42,.16),
-                0 0 35px rgba(10,132,255,.08);
-        }
-
-        .service-icon {
-            transform-style: preserve-3d;
-            transition: transform .35s cubic-bezier(.2,.7,.2,1);
-        }
-
-        .service-card:hover .service-icon {
-            transform: translateZ(34px) rotateY(-7deg) rotateX(4deg);
-        }
-
-        .pricing-card::after,
-        .service-card::after,
-        .stat-card::after {
-            content: "";
-            position: absolute;
-            width: 190px;
-            height: 190px;
-            top: -95px;
-            left: -95px;
-            border-radius: 50%;
-            background: radial-gradient(
-                circle,
-                rgba(255,255,255,.30) 0%,
-                rgba(73,184,255,.10) 35%,
-                transparent 70%
-            );
-            opacity: 0;
-            pointer-events: none;
-            transform: translateZ(45px);
-            transition: opacity .35s ease;
-        }
-
-        .pricing-card:hover::after,
-        .service-card:hover::after,
-        .stat-card:hover::after {
-            opacity: 1;
-        }
-
-        .btn-primary-custom,
-        .btn-outline-light,
-        .btn-light {
-            transform-style: preserve-3d;
-            transition:
-                transform .25s cubic-bezier(.2,.7,.2,1),
-                box-shadow .25s ease;
-        }
-
-        .btn-primary-custom:hover,
-        .btn-outline-light:hover,
-        .btn-light:hover {
-            transform: translateY(-3px) translateZ(8px);
-        }
-
-        /* Badge "Le plus demandé" */
-        .pricing-card > .popular-badge {
-            top: 14px;
-            left: 50%;
-            z-index: 20;
-            transform: translateX(-50%) translateZ(42px) !important;
-            padding: 9px 22px;
-            min-width: max-content;
-            white-space: nowrap;
-            border-radius: 0 0 16px 16px;
-            font-size: .82rem;
-            line-height: 1.2;
-            box-shadow: 0 10px 24px rgba(10,132,255,.22);
-        }
-
-        @media (max-width: 991.98px) {
-            .pricing-card,
-            .service-card,
-            .stat-card {
-                transform: none !important;
-            }
-
-            .pricing-card > *,
-            .service-card > *,
-            .stat-card > * {
-                transform: none;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .pricing-card,
-            .service-card,
-            .stat-card,
-            .btn-primary-custom,
-            .btn-outline-light,
-            .btn-light {
-                transition: none !important;
-                transform: none !important;
-            }
-        }
-    </style>
 
 </head>
 
@@ -254,7 +128,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="/index.html">
-                HYDA SERVICES
+                <span class="brand-logo" role="img" aria-label="HYDA"></span>
+                <span class="brand-word">Services</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
@@ -409,7 +284,7 @@
 
                         <h3>Nettoyage fauteuil</h3>
 
-                        <div class="price price-highlight">40€</div>
+                        <div class="price price-highlight">40&nbsp;€</div>
 
                         <ul>
 
@@ -420,7 +295,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Nettoyage fauteuil">
 
                             Je réserve
 
@@ -437,7 +312,7 @@
 
                         <h3>Canapé 2/3 places</h3>
 
-                        <div class="price price-highlight">60€</div>
+                        <div class="price price-highlight">60&nbsp;€</div>
 
                         <ul>
 
@@ -448,7 +323,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Canapé 2/3 places">
 
                             Je réserve
 
@@ -464,7 +339,7 @@
 
                         <h3>Canapé 4/5 places</h3>
 
-                        <div class="price price-highlight">70€</div>
+                        <div class="price price-highlight">70&nbsp;€</div>
 
                         <ul>
 
@@ -475,7 +350,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Canapé 4/5 places">
 
                             Je réserve
 
@@ -491,7 +366,7 @@
 
                         <h3>Canapé en U</h3>
 
-                        <div class="price price-highlight">80€</div>
+                        <div class="price price-highlight">80&nbsp;€</div>
 
                         <ul>
 
@@ -502,7 +377,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Canapé en U">
 
                             Je réserve
 
@@ -518,7 +393,7 @@
 
                         <h3>Nettoyage pouf</h3>
 
-                        <div class="price price-highlight">19€</div>
+                        <div class="price price-highlight">19&nbsp;€</div>
 
                         <ul>
 
@@ -529,7 +404,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Nettoyage pouf">
 
                             Je réserve
 
@@ -545,7 +420,7 @@
 
                         <h3>Chaise</h3>
 
-                        <div class="price price-highlight">15€</div>
+                        <div class="price price-highlight">15&nbsp;€</div>
 
                         <ul>
 
@@ -556,7 +431,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Chaise">
 
                             Je réserve
 
@@ -571,7 +446,7 @@
 
                         <h3>Nettoyage terrasse</h3>
 
-                        <div class="price price-highlight">6€/m²</div>
+                        <div class="price price-highlight">6&nbsp;€/m²</div>
 
                         <ul>
 
@@ -582,7 +457,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Nettoyage terrasse">
 
                             Je réserve
 
@@ -597,7 +472,7 @@
 
                         <h3>Nettoyage fin de chantier</h3>
 
-                        <div class="price price-highlight">10€/m²</div>
+                        <div class="price price-highlight">10&nbsp;€/m²</div>
 
                         <ul>
 
@@ -608,7 +483,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Nettoyage fin de chantier">
 
                             Je réserve
 
@@ -623,7 +498,7 @@
 
                         <h3>Nettoyage locaux et habitations</h3>
 
-                        <div class="price price-highlight">4€/m²</div>
+                        <div class="price price-highlight">4&nbsp;€/m²</div>
 
                         <ul>
 
@@ -634,7 +509,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Nettoyage locaux et habitations">
 
                             Je réserve
 
@@ -649,7 +524,7 @@
 
                         <h3>Matelas 2 places</h3>
 
-                        <div class="price price-highlight">70€</div>
+                        <div class="price price-highlight">70&nbsp;€</div>
 
                         <ul>
 
@@ -660,7 +535,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Matelas 2 places">
 
                             Je réserve
 
@@ -675,7 +550,7 @@
 
                         <h3>Matelas 1 place</h3>
 
-                        <div class="price price-highlight">50€</div>
+                        <div class="price price-highlight">50&nbsp;€</div>
 
                         <ul>
 
@@ -686,7 +561,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Matelas 1 place">
 
                             Je réserve
 
@@ -701,7 +576,7 @@
 
                         <h3>Matelas bébé</h3>
 
-                        <div class="price price-highlight">40€</div>
+                        <div class="price price-highlight">40&nbsp;€</div>
 
                         <ul>
 
@@ -712,7 +587,7 @@
 
                         </ul>
 
-                        <a href="/calandrier.html" class="btn btn-primary-custom w-100">
+                        <a href="/calandrier.html" class="btn btn-tinted" aria-label="Je réserve : Matelas bébé">
 
                             Je réserve
 
@@ -743,7 +618,7 @@
              NOS SERVICES
     ========================= -->
 
-    <section class="pb-5" aria-labelledby="services-maison-title">
+    <section class="py-5 bg-light" aria-labelledby="services-maison-title">
 
         <div class="container">
 
@@ -1243,9 +1118,9 @@
 
                     <h5>Contact</h5>
 
-                    <p><i class="bi bi-telephone"></i> 06 72 51 99 38</p>
+                    <p><a href="tel:+33672519938"><i class="bi bi-telephone"></i> 06 72 51 99 38</a></p>
 
-                    <p><i class="bi bi-envelope"></i> hydaservices@gmail.com</p>
+                    <p><a href="mailto:hydaservices@gmail.com"><i class="bi bi-envelope"></i> hydaservices@gmail.com</a></p>
 
                     <p>
                         <i class="bi bi-geo-alt"></i>
@@ -1260,9 +1135,9 @@
 
                     <div class="social-links">
 
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
 
                     </div>
 
