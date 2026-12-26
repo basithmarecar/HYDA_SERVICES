@@ -1479,8 +1479,13 @@ section.confirmation-card {
     }
 }
 
-/* Menu sur une seule ligne sur les petits ordinateurs */
+/* Petits ordinateurs */
 @media (min-width: 992px) and (max-width: 1199.98px) {
+    /* Le texte d'accueil s'arrête avant la photo */
+    .hero-content {
+        max-width: calc(4vw + 430px);
+    }
+
     .navbar .nav-link,
     .navbar .btn {
         white-space: nowrap;
