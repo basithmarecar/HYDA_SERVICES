@@ -1,0 +1,5 @@
+# Photos et vidéos d'origine, trop lourdes pour le site.
+# Les versions allégées sont dans images/ et assets/videos/.
+images/avant-*.jpeg
+images/apres-*.jpeg
+images/Video-*.mp4

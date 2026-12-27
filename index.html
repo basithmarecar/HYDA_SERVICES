@@ -55,7 +55,7 @@
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5/index.min.css">
 
-    <link rel="stylesheet" href="/css/style.css?v=20261226">
+    <link rel="stylesheet" href="/css/style.css?v=20261227">
 
     <!-- Favicon -->
     <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
@@ -252,14 +252,14 @@
 
             <div class="container">
 
-                <div class="row align-items-center g-4">
+                <div class="row align-items-center g-4 g-lg-5">
 
                     <div class="col-lg-4">
 
                         <h2 id="avant-apres-title">Avant et après notre passage</h2>
 
                         <p class="text-muted my-4">
-                            Faites glisser le curseur pour voir la différence.
+                            Un canapé taché, nettoyé chez un client. Faites glisser le curseur pour voir la différence.
                         </p>
 
                         <a href="/portfolio.html" class="btn btn-tinted">
@@ -268,79 +268,76 @@
 
                     </div>
 
-                    <div class="col-md-6 col-lg-4">
+                    <div class="col-lg-8">
 
-                        <div class="portfolio-card">
-
-                            <div class="before-after-container ba-canape">
-
-                                <img src="images/avant-canape.webp" alt="Canapé avant nettoyage professionnel"
-                                    class="base-image" loading="lazy" decoding="async">
-
-                                <div class="overlay-wrapper">
-                                    <img src="images/apres-canape.webp" alt="Canapé après nettoyage professionnel"
-                                        class="overlay-image" loading="lazy" decoding="async">
-                                </div>
-
-                                <input type="range" class="slider" min="0" max="100" value="50"
-                                    aria-label="Canapé : comparer avant et après le nettoyage">
-
-                                <div class="slider-line"></div>
-
-                                <div class="slider-button">
-                                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
-                                </div>
-
-                                <span class="label-before">Avant</span>
-                                <span class="label-after">Après</span>
-
+                        <div class="before-after-container">
+                        
+                            <img src="images/canape-meridienne-avant-800.webp"
+                                srcset="images/canape-meridienne-avant-800.webp 800w, images/canape-meridienne-avant.webp 1600w"
+                                sizes="(min-width: 992px) 860px, 100vw" width="1600" height="1200"
+                                alt="Canapé gris à méridienne avant nettoyage" class="base-image" loading="lazy" decoding="async">
+                        
+                            <div class="overlay-wrapper">
+                                <img src="images/canape-meridienne-apres-800.webp"
+                                    srcset="images/canape-meridienne-apres-800.webp 800w, images/canape-meridienne-apres.webp 1600w"
+                                    sizes="(min-width: 992px) 860px, 100vw" width="1600" height="1200"
+                                    alt="Canapé gris à méridienne après nettoyage" class="overlay-image" loading="lazy" decoding="async">
                             </div>
-
-                            <div class="p-4">
-                                <h3>Canapé</h3>
-                                <p class="text-muted mb-0">Taches, odeurs et allergènes éliminés.</p>
+                        
+                            <input type="range" class="slider" min="0" max="100" value="50"
+                                aria-label="Canapé gris à méridienne : comparer avant et après le nettoyage">
+                        
+                            <div class="slider-line"></div>
+                        
+                            <div class="slider-button">
+                                <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
                             </div>
-
+                        
+                            <span class="label-before">Avant</span>
+                            <span class="label-after">Après</span>
+                        
                         </div>
 
                     </div>
 
-                    <div class="col-md-6 col-lg-4">
+                </div>
 
-                        <div class="portfolio-card">
+            </div>
 
-                            <div class="before-after-container">
+        </section>
 
-                                <img src="images/avant-matelas.webp" alt="Matelas avant nettoyage professionnel"
-                                    class="base-image" loading="lazy" decoding="async">
+        <!-- Vidéo -->
 
-                                <div class="overlay-wrapper">
-                                    <img src="images/apres-matelas.webp" alt="Matelas après nettoyage professionnel"
-                                        class="overlay-image" loading="lazy" decoding="async">
-                                </div>
+        <section class="work-section" aria-labelledby="video-title">
 
-                                <input type="range" class="slider" min="0" max="100" value="50"
-                                    aria-label="Matelas : comparer avant et après le nettoyage">
+            <div class="container work-grid">
 
-                                <div class="slider-line"></div>
+                <div class="work-video">
 
-                                <div class="slider-button">
-                                    <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
-                                </div>
+                    <!-- Lancée par js/script.js quand elle est visible à l'écran -->
+                    <video src="assets/videos/nettoyage-canape.mp4" poster="images/video-canape-apercu.jpg"
+                        width="640" height="854" muted loop playsinline preload="none" data-autoplay
+                        aria-label="Un technicien passe l'embout d'extraction sur l'assise d'un canapé gris"></video>
 
-                                <span class="label-before">Avant</span>
-                                <span class="label-after">Après</span>
+                    <button type="button" class="video-toggle" data-video-toggle>
+                        <i class="bi bi-play-fill" aria-hidden="true"></i>
+                        <span>Lecture</span>
+                    </button>
 
-                            </div>
+                </div>
 
-                            <div class="p-4">
-                                <h3>Matelas</h3>
-                                <p class="text-muted mb-0">Nettoyé en profondeur et désinfecté.</p>
-                            </div>
+                <div>
 
-                        </div>
+                    <h2 id="video-title">Regardez-nous travailler</h2>
 
-                    </div>
+                    <p class="text-muted my-4">
+                        Nous appliquons le produit, puis la machine aspire l'eau et la saleté
+                        qui étaient dans le tissu. Passage après passage, la couleur revient.
+                    </p>
+
+                    <a href="/contact.html" class="btn btn-primary-custom">
+                        Demander un devis
+                    </a>
 
                 </div>
 
@@ -793,7 +790,7 @@
 
                         <a href="/services-maison.html" class="photo-card reveal">
 
-                            <img src="images/apres-matelas.webp" alt="Matelas après nettoyage" loading="lazy" decoding="async">
+                            <img src="images/matelas-tache-apres-800.webp" alt="Matelas après nettoyage" loading="lazy" decoding="async">
 
                             <h3>Nettoyage matelas <i class="bi bi-chevron-right" aria-hidden="true"></i></h3>
 
@@ -1132,7 +1129,7 @@
 
     <!-- JS -->
 
-    <script src="/js/script.js?v=20261226"></script>
+    <script src="/js/script.js?v=20261227"></script>
 
 </body>
 

@@ -635,4 +635,55 @@ ${message || "Aucune précision supplémentaire."}`;
 
     });
 
+    // =========================
+    // Vidéo d'accueil : lecture à l'écran, bouton pause
+    // =========================
+
+    document.querySelectorAll("video[data-autoplay]").forEach((video) => {
+
+        const button = video.parentElement.querySelector("[data-video-toggle]");
+
+        // Pas de lecture automatique si le visiteur limite les animations ou les données
+        let wanted = !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            && !navigator.connection?.saveData;
+
+        let visible = false;
+
+        const sync = () => {
+
+            if (wanted && visible) {
+                video.play().catch(() => {});
+            } else {
+                video.pause();
+            }
+
+        };
+
+        const updateButton = () => {
+
+            button.querySelector("i").className = video.paused ? "bi bi-play-fill" : "bi bi-pause-fill";
+            button.querySelector("span").textContent = video.paused ? "Lecture" : "Pause";
+
+        };
+
+        video.addEventListener("play", updateButton);
+        video.addEventListener("pause", updateButton);
+
+        button.addEventListener("click", () => {
+
+            wanted = video.paused;
+            visible = true;
+            sync();
+
+        });
+
+        new IntersectionObserver(([entry]) => {
+
+            visible = entry.isIntersecting;
+            sync();
+
+        }, { threshold: 0.35 }).observe(video);
+
+    });
+
 });
